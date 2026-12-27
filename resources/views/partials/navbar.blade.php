@@ -16,12 +16,12 @@
                 Ekosistem
             </a>
             <a href="{{ route('features') }}" class="font-body text-body flex h-8 flex-col justify-center border-b py-1 transition {{ request()->routeIs('features') ? 'border-primary text-primary' : 'border-transparent text-ink-soft hover:text-primary' }}">
-                FItur
+                Fitur
             </a>
-            <a href="{{ route('hardware') }}#katalog-perangkat" class="font-body text-body flex h-8 flex-col justify-center border-b py-1 transition {{ request()->routeIs('hardware') ? 'border-primary text-primary' : 'border-transparent text-ink-soft hover:text-primary' }}">
+            <a href="{{ route('hardware') }}" class="font-body text-body flex h-8 flex-col justify-center border-b py-1 transition {{ request()->routeIs('hardware') ? 'border-primary text-primary' : 'border-transparent text-ink-soft hover:text-primary' }}">
                 Perangkat
             </a>
-            <a href="{{ route('pricing') }}#pilihan-paket" class="font-body text-body flex h-8 flex-col justify-center border-b py-1 transition {{ request()->routeIs('pricing') ? 'border-primary text-primary' : 'border-transparent text-ink-soft hover:text-primary' }}">
+            <a href="{{ route('pricing') }}" class="font-body text-body flex h-8 flex-col justify-center border-b py-1 transition {{ request()->routeIs('pricing') ? 'border-primary text-primary' : 'border-transparent text-ink-soft hover:text-primary' }}">
                 Harga
             </a>
             <a href="{{ route('get-demo') }}" class="font-body text-body flex h-8 flex-col justify-center border-b py-1 transition {{ request()->routeIs('get-demo') ? 'border-primary text-primary' : 'border-transparent text-ink-soft hover:text-primary' }}">
@@ -31,10 +31,6 @@
 
         <!-- Right Controls -->
         <div class="hidden lg:flex items-center gap-lg shrink-0">
-            <div class="inline-flex items-center p-2xs rounded-sm border border-border-soft bg-bg" role="group" aria-label="Pilih bahasa">
-                <button type="button" class="px-xs py-2xs rounded-sm font-caption text-caption text-text-muted hover:text-ink transition-colors duration-150">EN</button>
-                <button type="button" aria-pressed="true" class="px-xs py-2xs rounded-sm font-caption text-caption bg-ink text-bg">ID</button>
-            </div>
             <!-- Quote Cart Button -->
             <a href="{{ route('quote') }}" data-quote-drawer-trigger aria-controls="quote-drawer" aria-haspopup="dialog" class="inline-flex items-center gap-xs font-button text-button text-ink hover:text-primary transition-colors duration-150">
                 <span>Penawaran</span>
@@ -55,9 +51,9 @@
             </summary>
             <nav class="absolute right-0 top-full z-50 mt-3 flex w-56 flex-col gap-1 rounded-xl border border-[#E8E3DA] bg-white p-2 text-[15px] text-[#3D3A35] shadow-lg">
                 <a href="{{ route('ecosystem') }}" class="rounded-lg px-3 py-2 hover:bg-[#F6F7F4]">Ekosistem</a>
-                <a href="{{ route('features') }}#fitur-pos" class="rounded-lg px-3 py-2 hover:bg-[#F6F7F4]">Fitur</a>
-                <a href="{{ route('hardware') }}#katalog-perangkat" class="rounded-lg px-3 py-2 hover:bg-[#F6F7F4]">Perangkat</a>
-                <a href="{{ route('pricing') }}#pilihan-paket" class="rounded-lg px-3 py-2 hover:bg-[#F6F7F4]">Harga</a>
+                <a href="{{ route('features') }}" class="rounded-lg px-3 py-2 hover:bg-[#F6F7F4]">Fitur</a>
+                <a href="{{ route('hardware') }}" class="rounded-lg px-3 py-2 hover:bg-[#F6F7F4]">Perangkat</a>
+                <a href="{{ route('pricing') }}" class="rounded-lg px-3 py-2 hover:bg-[#F6F7F4]">Harga</a>
                 <a href="{{ route('get-demo') }}" class="rounded-lg px-3 py-2 hover:bg-[#F6F7F4]">Jadwalkan Demo</a>
                 <a href="{{ route('quote') }}" data-quote-drawer-trigger aria-controls="quote-drawer" aria-haspopup="dialog" class="flex items-center justify-between rounded-lg px-3 py-2 hover:bg-[#F6F7F4]">
                     <span>Penawaran</span>

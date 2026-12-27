@@ -15,6 +15,22 @@
     @include('partials.navbar')
 
     <main class="flex-1">
+        <svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+            <symbol id="icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+            <symbol id="icon-layout-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></symbol>            <symbol id="icon-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.73 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 22 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 4 8v8a2 2 0 0 0 1.73 1.73z"/><path d="M12 22V12"/><path d="m3.29 7 8.71 5 8.71-5"/><path d="m7.5 4.27 9 5.15"/></symbol>
+            <symbol id="icon-receipt-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 16H8"/><path d="M14 8H8"/><path d="M16 12H8"/><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"/></symbol>
+            <symbol id="icon-users-round" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/></symbol>
+            <symbol id="icon-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18l-1.5-6h-15z"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/><path d="M3 10a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></symbol>
+            <symbol id="icon-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6"/><path d="M12 21V9"/><path d="M19 21V3"/></symbol>
+            <symbol id="icon-trending-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+            <symbol id="icon-circle-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></symbol>
+            <symbol id="icon-circle-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></symbol>
+            <symbol id="icon-coffee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></symbol>
+            <symbol id="icon-qr-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></symbol>
+            <symbol id="icon-banknote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol>
+            <symbol id="icon-credit-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/><path d="M6 14h2"/></symbol>
+        </svg>
+
         <!-- Hero Section (Only place with subtle hero glow) -->
         <section class="relative overflow-hidden pt-2xl pb-4xl" style="background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 70%);">
             <!-- Hero Glow Orbs -->
@@ -243,80 +259,211 @@
                     <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">
                         Kelola menu dan pantau penjualan
                     </h2>
-                    <div class="w-full divide-y divide-border-soft border-y border-border-soft">
-                        <details class="group py-md" open="">
-                            <summary class="flex items-center justify-between gap-md cursor-pointer list-none [&::-webkit-details-marker]:hidden font-title text-title text-ink hover:text-primary">
+                    <div id="ringkasan-accordion" class="w-full divide-y divide-border-soft border-y border-border-soft">
+                        <details class="group py-md" data-ringkasan-item="0" open>
+                            <summary class="flex items-center justify-between gap-md cursor-pointer list-none [&::-webkit-details-marker]:hidden font-title text-title text-ink hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                                 <span data-design-text-token="title">Ringkasan penjualan</span>
-                                <svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down preview-icon transition-transform duration-150 group-open:rotate-180"><path d="m6 9 6 6 6-6"/></svg>
+                                <svg class="lucide lucide-chevron-down text-text-muted transition-transform duration-150 group-open:rotate-180" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chevron-down"/></svg>
                             </summary>
                             <p data-design-text-token="body-small" class="pt-xs font-body text-body-small text-text-muted">
                                 Pantau omzet, laba kotor, dan rata-rata transaksi berdasarkan rentang waktu atau per shift kasir.
                             </p>
                         </details>
-                    <details class="group py-md">
-                        <summary class="flex items-center justify-between gap-md cursor-pointer list-none [&::-webkit-details-marker]:hidden font-title text-title text-ink hover:text-primary">
-                            <span data-design-text-token="title">Pengelolaan produk & modifier</span>
-                            <svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down preview-icon transition-transform duration-150 group-open:rotate-180"><path d="m6 9 6 6 6-6"/></svg>
-                        </summary>
-                        <p data-design-text-token="body-small" class="pt-xs font-body text-body-small text-text-muted">
-                            Atur varian ukuran, level pedas, dan topping tambahan dengan harga berbeda di tiap cabang.
-                        </p>
-                    </details>
-                    <details class="group py-md">
-                        <summary class="flex items-center justify-between gap-md cursor-pointer list-none [&::-webkit-details-marker]:hidden font-title text-title text-ink hover:text-primary">
-                            <span data-design-text-token="title">Laporan transaksi harian</span>
-                            <svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down preview-icon transition-transform duration-150 group-open:rotate-180"><path d="m6 9 6 6 6-6"/></svg>
-                        </summary>
-                        <p data-design-text-token="body-small" class="pt-xs font-body text-body-small text-text-muted">
-                            Rekap penutupan kasir (tutup buku) otomatis tanpa hitung manual di akhir jam operasional.
-                        </p>
-                    </details>
+                        <details class="group py-md" data-ringkasan-item="1">
+                            <summary class="flex items-center justify-between gap-md cursor-pointer list-none [&::-webkit-details-marker]:hidden font-title text-title text-ink hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                                <span data-design-text-token="title">Pengelolaan produk & modifier</span>
+                                <svg class="lucide lucide-chevron-down text-text-muted transition-transform duration-150 group-open:rotate-180" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chevron-down"/></svg>
+                            </summary>
+                            <p data-design-text-token="body-small" class="pt-xs font-body text-body-small text-text-muted">
+                                Atur varian ukuran, level pedas, dan topping tambahan dengan harga berbeda di tiap cabang.
+                            </p>
+                        </details>
+                        <details class="group py-md" data-ringkasan-item="2">
+                            <summary class="flex items-center justify-between gap-md cursor-pointer list-none [&::-webkit-details-marker]:hidden font-title text-title text-ink hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                                <span data-design-text-token="title">Laporan transaksi harian</span>
+                                <svg class="lucide lucide-chevron-down text-text-muted transition-transform duration-150 group-open:rotate-180" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chevron-down"/></svg>
+                            </summary>
+                            <p data-design-text-token="body-small" class="pt-xs font-body text-body-small text-text-muted">
+                                Rekap penutupan kasir (tutup buku) otomatis tanpa hitung manual di akhir jam operasional.
+                            </p>
+                        </details>
                     </div>
                 </div>
 
-            <!-- Right Column: Signature 3 — Panel Ringkasan (Green Panel + Stat Tiles) -->
-            <div class="lg:col-span-7">
-                <div class="rounded-xl bg-primary text-bg p-lg sm:p-xl border border-ink flex flex-col gap-lg">
-                <div class="flex items-center justify-between gap-md">
-                    <div>
-                    <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-primary-on-dark">RINGKASAN SHIFT</span>
-                    <h3 data-design-text-token="title" class="font-title text-title text-bg mt-2xs">Kedai Senja</h3>
-                    </div>
-                    <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-surface text-primary-on-dark-soft font-data text-data tabular-nums">10:42 WIB</span>
-                </div>
+                <!-- Right Column: Interactive Dashboard Preview Stage -->
+                <div class="lg:col-span-7">
+                    <div class="rounded-xl bg-primary-tint border border-ink p-md sm:p-lg">
+                        <div id="ringkasan-preview" class="rounded-lg bg-bg-paper border border-ink overflow-hidden flex min-h-[420px]">
+                            <!-- Mini Sidebar Rail -->
+                            <aside aria-label="Navigasi pratinjau panel" class="w-[56px] shrink-0 bg-bg border-r border-border-soft py-md flex flex-col items-center gap-sm">
+                                <span class="w-xl h-xl rounded-md bg-primary text-bg inline-flex items-center justify-center mb-xs">
+                                    <svg class="lucide lucide-receipt-text text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg>
+                                </span>
+                                <button type="button" data-ringkasan-nav="0" aria-label="Lihat Ringkasan penjualan" aria-controls="ringkasan-preview" aria-pressed="true" class="ringkasan-nav-btn w-xl h-xl rounded-md bg-primary-tint text-primary inline-flex items-center justify-center transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                                    <svg class="lucide lucide-layout-grid text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-layout-grid"/></svg>
+                                </button>
+                                <button type="button" data-ringkasan-nav="1" aria-label="Lihat Pengelolaan produk" aria-controls="ringkasan-preview" aria-pressed="false" class="ringkasan-nav-btn w-xl h-xl rounded-md text-text-muted hover:text-ink hover:bg-bg-subtle inline-flex items-center justify-center transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                                    <svg class="lucide lucide-package text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-package"/></svg>
+                                </button>
+                                <button type="button" data-ringkasan-nav="2" aria-label="Lihat Laporan transaksi" aria-controls="ringkasan-preview" aria-pressed="false" class="ringkasan-nav-btn w-xl h-xl rounded-md text-text-muted hover:text-ink hover:bg-bg-subtle inline-flex items-center justify-center transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                                    <svg class="lucide lucide-receipt-text text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg>
+                                </button>
+                                <span aria-hidden="true" class="w-xl h-xl rounded-md text-text-muted/60 inline-flex items-center justify-center">
+                                    <svg class="lucide lucide-users-round text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-users-round"/></svg>
+                                </span>
+                                <span aria-hidden="true" class="w-xl h-xl rounded-md text-text-muted/60 inline-flex items-center justify-center">
+                                    <svg class="lucide lucide-storefront text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-store"/></svg>
+                                </span>
+                            </aside>
 
-                <!-- Stat Tiles Group (rounded-lg 16px) -->
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-md rounded-lg">
-                    <div class="rounded-lg bg-primary-surface p-md flex flex-col gap-2xs">
-                    <span data-design-text-token="caption" class="font-caption text-caption text-primary-on-dark-soft">Omzet Hari Ini</span>
-                    <span data-design-text-token="title-stat" class="font-headline text-title-stat text-bg tabular-nums">Rp14.8Jt</span>
-                    <span data-design-text-token="data" class="font-data text-data text-primary-on-dark tabular-nums">+18,4% vs kemarin</span>
-                    </div>
-                    <div class="rounded-lg bg-primary-surface p-md flex flex-col gap-2xs">
-                    <span data-design-text-token="caption" class="font-caption text-caption text-primary-on-dark-soft">Total Transaksi</span>
-                    <span data-design-text-token="title-stat" class="font-headline text-title-stat text-bg tabular-nums">342 Struk</span>
-                    <span data-design-text-token="data" class="font-data text-data text-primary-on-dark tabular-nums">Rata-rata Rp43.421</span>
-                    </div>
-                    <div class="rounded-lg bg-primary-surface p-md flex flex-col gap-2xs">
-                    <span data-design-text-token="caption" class="font-caption text-caption text-primary-on-dark-soft">Laba Kotor</span>
-                    <span data-design-text-token="title-stat" class="font-headline text-title-stat text-bg tabular-nums">64,2%</span>
-                    <span data-design-text-token="data" class="font-data text-data text-primary-on-dark tabular-nums">Menu terlaris: Kopi Susu</span>
-                    </div>
-                </div>
+                            <!-- Preview Canvas Area -->
+                            <div class="flex-1 min-w-0 p-md sm:p-lg flex flex-col justify-between gap-lg bg-bg-subtle/60">
+                                <!-- Panel 0: Ringkasan Penjualan -->
+                                <div id="ringkasan-panel-0" data-ringkasan-panel="0" role="group" aria-label="Pratinjau ringkasan penjualan" class="flex-1 flex flex-col justify-between gap-lg">
+                                    <div class="flex flex-col gap-md">
+                                        <div class="flex flex-wrap items-center gap-sm">
+                                            <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-body text-body-small text-ink">
+                                                <svg class="lucide lucide-chart-no-axes-column-increasing text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chart"/></svg>
+                                                <span>Omzet <strong class="font-medium tabular-nums">Rp47,4 jt</strong></span>
+                                            </span>
+                                            <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-body text-body-small text-ink">
+                                                <svg class="lucide lucide-receipt-text text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg>
+                                                <span class="tabular-nums">332 transaksi</span>
+                                            </span>
+                                            <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-body text-body-small text-ink">
+                                                <svg class="lucide lucide-trending-up text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-trending-up"/></svg>
+                                                <span>Laba kotor naik</span>
+                                            </span>
+                                        </div>
 
-                <!-- Consistent Order Row matching Struk & Tiket -->
-                <div class="rounded-lg bg-primary-surface p-md flex flex-wrap items-center justify-between gap-sm border border-footer-line">
-                    <div class="flex items-center gap-sm">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B4EAC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check preview-icon"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>
-                    <div>
-                        <p data-design-text-token="body-small" class="font-body text-body-small text-bg font-medium">Transaksi terbaru: Meja 08 · Kopi Susu Aren &amp; 2 menu</p>
-                        <p data-design-text-token="data" class="font-data text-data text-primary-on-dark-soft tabular-nums">Struk #AK-2048 · Tiket Dapur &amp; Bar terkirim</p>
+                                        <!-- Bar Chart Preview -->
+                                        <div class="relative pt-md px-xs" role="img" aria-label="Grafik omzet enam periode">
+                                            <div class="grid grid-cols-6 gap-sm items-end h-[132px]">
+                                                <div class="bg-primary-tint border border-primary/30 rounded-t-md h-[48%]"></div>
+                                                <div class="bg-primary-tint border border-primary/30 rounded-t-md h-[62%]"></div>
+                                                <div class="bg-primary-tint border border-primary/30 rounded-t-md h-[54%]"></div>
+                                                <div class="bg-primary-tint border border-primary/30 rounded-t-md h-[76%]"></div>
+                                                <div class="relative bg-primary border border-ink rounded-t-md h-[92%]">
+                                                    <span class="absolute -top-md -left-sm px-sm py-2xs rounded-full bg-ink text-bg font-caption text-caption whitespace-nowrap">Pemilik</span>
+                                                </div>
+                                                <div class="bg-primary-tint border border-primary/30 rounded-t-md h-[68%]"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Bottom Summary Card -->
+                                    <div class="rounded-lg bg-bg border border-ink p-md flex flex-wrap items-center justify-between gap-md">
+                                        <div class="flex items-center gap-md">
+                                            <span class="w-3xl h-3xl rounded-lg bg-primary text-bg inline-flex items-center justify-center shrink-0">
+                                                <svg class="lucide lucide-storefront text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-store"/></svg>
+                                            </span>
+                                            <div class="flex flex-col gap-2xs">
+                                                <span class="inline-flex self-start items-center px-xs py-2xs rounded-sm bg-primary-tint text-primary font-caption text-caption">Hari ini</span>
+                                                <p class="font-title text-title text-ink">Kedai Senja — Kemang</p>
+                                                <p class="font-data text-data text-primary tabular-nums">Rp4.200.000 · 38 nota</p>
+                                            </div>
+                                        </div>
+                                        <span class="inline-flex items-center justify-center px-md py-xs rounded-md bg-primary-tint text-primary font-button text-button">Laporan</span>
+                                    </div>
+                                </div>
+
+                                <!-- Panel 1: Pengelolaan Produk & Modifier -->
+                                <div id="ringkasan-panel-1" data-ringkasan-panel="1" role="group" aria-label="Pratinjau pengelolaan produk" hidden class="flex-1 flex flex-col justify-between gap-lg">
+                                    <div class="flex flex-wrap items-center gap-sm pt-xs">
+                                        <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-body text-body-small text-ink">
+                                            <svg class="lucide lucide-circle-check text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg>
+                                            <span>Es kopi susu <span class="text-text-muted tabular-nums">28rb</span></span>
+                                        </span>
+                                        <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-body text-body-small text-ink">
+                                            <svg class="lucide lucide-circle-minus text-accent-time text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-minus"/></svg>
+                                            <span>Croissant <span class="text-text-muted tabular-nums">32rb</span></span>
+                                        </span>
+                                        <span class="relative inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-body text-body-small text-ink">
+                                            <svg class="lucide lucide-circle-check text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg>
+                                            <span>Matcha latte <span class="text-text-muted tabular-nums">35rb</span></span>
+                                            <span class="ml-xs px-xs py-2xs rounded-full bg-ink text-bg font-caption text-caption">Manajer</span>
+                                        </span>
+                                        <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-body text-body-small text-ink">
+                                            <svg class="lucide lucide-circle-minus text-accent-time text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-minus"/></svg>
+                                            <span>Pisang goreng <span class="text-text-muted tabular-nums">22rb</span></span>
+                                        </span>
+                                        <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-body text-body-small text-ink">
+                                            <svg class="lucide lucide-circle-check text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg>
+                                            <span>Nasi campur <span class="text-text-muted tabular-nums">45rb</span></span>
+                                        </span>
+                                        <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-body text-body-small text-ink">
+                                            <svg class="lucide lucide-circle-check text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg>
+                                            <span>Americano <span class="text-text-muted tabular-nums">25rb</span></span>
+                                        </span>
+                                    </div>
+
+                                    <!-- Bottom Active Menu Card -->
+                                    <div class="rounded-lg bg-bg border border-ink p-md flex flex-wrap items-center justify-between gap-md">
+                                        <div class="flex items-center gap-md">
+                                            <span class="w-3xl h-3xl rounded-lg bg-primary text-bg inline-flex items-center justify-center shrink-0">
+                                                <svg class="lucide lucide-coffee text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-coffee"/></svg>
+                                            </span>
+                                            <div class="flex flex-col gap-2xs">
+                                                <span class="inline-flex self-start items-center px-xs py-2xs rounded-sm bg-primary-tint text-primary font-caption text-caption">Aktif di kasir</span>
+                                                <p class="font-title text-title text-ink">Es kopi susu gula aren</p>
+                                                <p class="font-data text-data text-primary tabular-nums">Rp28.000 · Minuman</p>
+                                            </div>
+                                        </div>
+                                        <span class="inline-flex items-center justify-center px-md py-xs rounded-md bg-primary-tint text-primary font-button text-button">Simpan</span>
+                                    </div>
+                                </div>
+
+                                <!-- Panel 2: Laporan Transaksi Harian -->
+                                <div id="ringkasan-panel-2" data-ringkasan-panel="2" role="group" aria-label="Pratinjau laporan transaksi" hidden class="flex-1 flex flex-col justify-between gap-lg">
+                                    <div class="flex flex-col gap-md">
+                                        <!-- Payment Filter Tabs -->
+                                        <div class="flex flex-wrap items-center gap-xs">
+                                            <span class="inline-flex items-center px-md py-2xs rounded-full bg-primary text-bg font-button text-button">QRIS</span>
+                                            <span class="inline-flex items-center px-md py-2xs rounded-full bg-bg border border-border-soft text-ink font-button text-button">Tunai</span>
+                                            <span class="inline-flex items-center px-md py-2xs rounded-full bg-bg border border-border-soft text-ink font-button text-button">Kartu</span>
+                                        </div>
+
+                                        <!-- Transaction Pills -->
+                                        <div class="flex flex-wrap items-center gap-sm">
+                                            <span class="relative inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-data text-data text-ink tabular-nums">
+                                                <svg class="lucide lucide-qr-code text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-qr-code"/></svg>
+                                                <span>#0332 Rp84.000</span>
+                                                <span class="ml-xs px-xs py-2xs rounded-full bg-ink text-bg font-caption text-caption">Kasir</span>
+                                            </span>
+                                            <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-data text-data text-ink tabular-nums">
+                                                <svg class="lucide lucide-banknote text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-banknote"/></svg>
+                                                <span>#0331 Rp56.000</span>
+                                            </span>
+                                            <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-data text-data text-ink tabular-nums">
+                                                <svg class="lucide lucide-credit-card text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-credit-card"/></svg>
+                                                <span>#0329 Rp120.000</span>
+                                            </span>
+                                            <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-bg border border-ink font-data text-data text-ink tabular-nums">
+                                                <svg class="lucide lucide-qr-code text-primary text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-qr-code"/></svg>
+                                                <span>#0327 Rp42.000</span>
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Bottom Transaction Detail Card -->
+                                    <div class="rounded-lg bg-bg border border-ink p-md flex flex-wrap items-center justify-between gap-md">
+                                        <div class="flex items-center gap-md">
+                                            <span class="w-3xl h-3xl rounded-lg bg-primary text-bg inline-flex items-center justify-center shrink-0">
+                                                <svg class="lucide lucide-qr-code text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-qr-code"/></svg>
+                                            </span>
+                                            <div class="flex flex-col gap-2xs">
+                                                <span class="inline-flex self-start items-center px-xs py-2xs rounded-sm bg-primary-tint text-primary font-caption text-caption">Selesai</span>
+                                                <p class="font-title text-title text-ink">Nota #0332 · Meja 4</p>
+                                                <p class="font-data text-data text-primary tabular-nums">Rp84.000 · QRIS</p>
+                                            </div>
+                                        </div>
+                                        <span class="inline-flex items-center justify-center px-md py-xs rounded-md bg-primary-tint text-primary font-button text-button">Ekspor</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    </div>
-                    <span data-design-text-token="data" class="font-data text-data text-primary-on-dark font-medium tabular-nums">Rp184.000</span>
                 </div>
-                </div>
-            </div>
             </div>
         </section>
 
@@ -413,7 +560,7 @@
                     <thead>
                     <tr class="border-b border-ink">
                         <th scope="col" class="p-lg bg-bg-subtle w-1/3">
-                        <span data-design-text-token="title" class="font-title text-title text-ink">Fitur &amp; Manfaat</span>
+                        <span data-design-text-token="title" class="font-title text-title text-ink">Fitur & Manfaat</span>
                         </th>
                         <th scope="col" class="p-lg bg-bg-paper border-l border-border-soft w-1/3">
                         <span data-design-text-token="body" class="font-body text-body text-text-muted font-medium">Kasir Konvensional</span>

@@ -18,6 +18,17 @@ Route::get('/hardware', function () {
     return view('hardware');
 })->name('hardware');
 
+Route::get('/hardware/{slug}', function (string $slug) {
+    $devices = config('hardware.devices');
+
+    abort_unless(isset($devices[$slug]), 404);
+
+    return view('detail', [
+        'device' => [...$devices[$slug], 'slug' => $slug],
+        'relatedDevices' => collect($devices)->except($slug)->take(3),
+    ]);
+})->name('hardware.detail');
+
 Route::get('/pricing', function () {
     return view('pricing');
 })->name('pricing');

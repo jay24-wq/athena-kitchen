@@ -331,14 +331,15 @@
     }
 
     window.addQuoteItem = function (item) {
+        var quantity = Number.isInteger(Number(item.qty)) && Number(item.qty) > 0 ? Number(item.qty) : 1;
         var existingItem = quoteCart.find(function (cartItem) {
             return cartItem.name === item.name;
         });
 
         if (existingItem) {
-            existingItem.qty += 1;
+            existingItem.qty += quantity;
         } else {
-            quoteCart.push({ ...item, qty: 1 });
+            quoteCart.push({ ...item, qty: quantity });
         }
 
         saveCart(quoteCart);
