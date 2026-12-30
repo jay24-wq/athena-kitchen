@@ -13,7 +13,7 @@
         <div class="flex min-h-0 flex-1 flex-col gap-md overflow-y-auto p-lg">
             <div id="quote-drawer-items" class="flex flex-col gap-sm"></div>
 
-            <div id="quote-empty-state" hidden class="my-auto flex flex-col items-center gap-md rounded-xl border border-dashed border-border-dashed bg-bg-paper px-lg py-2xl text-center">
+            <div id="quote-empty-state" hidden class="my-auto flex flex-col items-center gap-md rounded-xl border border-dashed border-border-dashed bg-bg-paper px-lg py-2xl text-center shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                 <span class="inline-flex h-3xl w-3xl items-center justify-center rounded-full bg-primary-tint text-primary">
                     <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
                 </span>
@@ -44,7 +44,7 @@
                 <button type="button" id="open-quote-modal-btn" class="inline-flex h-2xl w-full items-center justify-center rounded-full bg-primary px-lg font-button text-button text-bg transition-colors hover:bg-primary-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                     <span data-design-text-token="button">Ajukan Penawaran</span>
                 </button>
-                <button type="button" data-close-quote-drawer class="inline-flex h-2xl w-full items-center justify-center rounded-full border border-ink bg-transparent px-lg font-button text-button text-ink transition-colors hover:bg-primary-tint focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <button type="button" data-close-quote-drawer class="inline-flex h-2xl w-full items-center justify-center rounded-full border border-border-soft bg-transparent px-lg font-button text-button text-ink transition-colors hover:bg-primary-tint focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                     <span data-design-text-token="button">Lanjut Jelajahi</span>
                 </button>
             </div>
@@ -135,7 +135,7 @@
     </div>
 </dialog>
 
-<div id="quote-toast" role="status" aria-live="polite" hidden class="fixed bottom-lg right-lg z-50 flex items-center gap-xs rounded-full border border-ink bg-bg-paper px-lg py-sm">
+<div id="quote-toast" role="status" aria-live="polite" hidden class="fixed bottom-lg right-lg z-50 flex items-center gap-xs rounded-full border border-border-soft bg-bg-paper px-lg py-sm">
     <svg aria-hidden="true" focusable="false" class="text-primary" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>
     <span id="quote-toast-text" data-design-text-token="body-small" class="font-body text-body-small text-ink">Ditambahkan ke Penawaran</span>
 </div>
@@ -218,7 +218,7 @@
             grandTotal += subtotal;
 
             var row = document.createElement('div');
-            row.className = 'rounded-lg border border-ink bg-bg-paper p-sm flex gap-sm items-start';
+            row.className = 'rounded-lg border border-border-soft bg-bg-paper p-sm flex gap-sm items-start shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]';
 
             var image = document.createElement('img');
             image.src = item.image || '';

@@ -48,7 +48,7 @@
 
           <!-- Billing Toggle -->
           <div class="pt-sm flex flex-col items-center gap-sm">
-            <div class="inline-flex items-center p-2xs rounded-full border border-ink bg-bg" role="group" aria-label="Pilih siklus tagihan" data-billing-toggle>
+            <div class="inline-flex items-center p-2xs rounded-full border border-border-soft bg-bg" role="group" aria-label="Pilih siklus tagihan" data-billing-toggle>
               <button type="button" id="billing-monthly" data-billing="monthly" aria-pressed="true" class="px-lg py-xs rounded-full bg-ink text-bg font-button text-button transition-colors duration-150">
                 <span data-design-text-token="button">Bulanan</span>
               </button>
@@ -70,7 +70,7 @@
           <div class="grid grid-cols-1 lg:grid-cols-3 gap-lg items-stretch">
 
             <!-- 01. Starter -->
-            <article class="bg-bg rounded-xl border border-ink p-xl flex flex-col gap-lg h-full">
+            <article class="bg-bg rounded-xl border border-border-soft p-xl flex flex-col gap-lg h-full">
               <div class="flex items-center justify-between gap-xs">
                 <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">01 · Starter</span>
                 <span data-design-text-token="caption" class="font-caption text-caption text-text-muted text-right">Untuk Usaha Kecil</span>
@@ -109,7 +109,7 @@
             </article>
 
             <!-- 02. Growth (Most Popular) -->
-            <article class="bg-bg-paper rounded-xl border-2 border-primary p-xl flex flex-col gap-lg h-full">
+            <article class="bg-bg-paper rounded-xl border-2 border-primary p-xl flex flex-col gap-lg h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between gap-xs">
                 <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums whitespace-nowrap">02 · Growth</span>
                 <span data-design-text-token="caption" class="font-caption text-caption text-primary text-right min-w-0">Paling Populer</span>
@@ -146,7 +146,7 @@
             </article>
 
             <!-- 03. Enterprise -->
-            <article class="bg-bg rounded-xl border border-ink p-xl flex flex-col gap-lg h-full">
+            <article class="bg-bg rounded-xl border border-border-soft p-xl flex flex-col gap-lg h-full">
               <div class="flex items-center justify-between gap-xs">
                 <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">03 · Enterprise</span>
                 <span data-design-text-token="caption" class="font-caption text-caption text-text-muted text-right">Untuk<br>Multi-Outlet</span>
@@ -191,9 +191,9 @@
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">Bandingkan fitur dan pilih paket yang paling sesuai untuk operasional harian Anda.</p>
           </div>
 
-          <div class="rounded-xl border border-ink bg-bg overflow-x-auto">
+          <div class="rounded-xl border border-border-soft bg-bg overflow-x-auto shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
             <table class="w-full text-left border-collapse min-w-[600px]">
-              <thead><tr class="border-b border-ink bg-bg-paper"><th scope="col" class="py-md px-lg font-eyebrow text-eyebrow uppercase text-text-muted">Fitur</th><th scope="col" class="py-md px-lg font-title text-title text-ink text-center">Starter</th><th scope="col" class="py-md px-lg font-title text-title text-primary text-center">Growth</th><th scope="col" class="py-md px-lg font-title text-title text-ink text-center">Enterprise</th></tr></thead>
+              <thead><tr class="border-b border-border-soft bg-bg-paper"><th scope="col" class="py-md px-lg font-eyebrow text-eyebrow uppercase text-text-muted">Fitur</th><th scope="col" class="py-md px-lg font-title text-title text-ink text-center">Starter</th><th scope="col" class="py-md px-lg font-title text-title text-primary text-center">Growth</th><th scope="col" class="py-md px-lg font-title text-title text-ink text-center">Enterprise</th></tr></thead>
               <tbody class="divide-y divide-border-soft">
                 <tr><td class="py-sm px-lg font-body text-body text-ink">Point of Sale</td><td class="py-sm px-lg text-center"><svg class="lucide lucide-check text-primary text-title mx-auto" width="1em" height="1em" role="img" aria-label="Tersedia"><use href="#icon-check"/></svg></td><td class="py-sm px-lg text-center bg-bg-paper"><svg class="lucide lucide-check text-primary text-title mx-auto" width="1em" height="1em" role="img" aria-label="Tersedia"><use href="#icon-check"/></svg></td><td class="py-sm px-lg text-center"><svg class="lucide lucide-check text-primary text-title mx-auto" width="1em" height="1em" role="img" aria-label="Tersedia"><use href="#icon-check"/></svg></td></tr>
                 <tr><td class="py-sm px-lg font-body text-body text-ink">Manajemen Menu</td><td class="py-sm px-lg text-center"><svg class="lucide lucide-check text-primary text-title mx-auto" width="1em" height="1em" role="img" aria-label="Tersedia"><use href="#icon-check"/></svg></td><td class="py-sm px-lg text-center bg-bg-paper"><svg class="lucide lucide-check text-primary text-title mx-auto" width="1em" height="1em" role="img" aria-label="Tersedia"><use href="#icon-check"/></svg></td><td class="py-sm px-lg text-center"><svg class="lucide lucide-check text-primary text-title mx-auto" width="1em" height="1em" role="img" aria-label="Tersedia"><use href="#icon-check"/></svg></td></tr>
@@ -224,7 +224,7 @@
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">Semua yang perlu Anda ketahui sebelum memulai.</p>
           </div>
 
-          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="default" class="max-w-3xl w-full mx-auto rounded-xl border border-ink bg-bg-paper p-lg md:p-xl">
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="default" class="max-w-3xl w-full mx-auto rounded-xl border border-border-soft bg-bg-paper p-lg md:p-xl">
             <div class="divide-y divide-border-soft">
               <details class="group py-md" open><summary class="flex items-center justify-between gap-md cursor-pointer list-none font-body text-body-lead text-ink hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span data-design-text-token="body-lead">Apakah tersedia versi percobaan sebelum berlangganan?</span><svg class="lucide lucide-chevron-down text-text-muted transition-transform duration-150 group-open:rotate-180" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chevron-down"/></svg></summary><div class="pt-sm pr-xl"><p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Ya, Anda dapat mencoba AthenaKitchen secara gratis selama 14 hari tanpa komitmen kartu kredit untuk menguji alur kasir, layar dapur, dan laporan penjualan di kedai Anda.</p></div></details>
               <details class="group py-md"><summary class="flex items-center justify-between gap-md cursor-pointer list-none font-body text-body-lead text-ink hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span data-design-text-token="body-lead">Apakah paket bisa ditingkatkan ketika bisnis berkembang?</span><svg class="lucide lucide-chevron-down text-text-muted transition-transform duration-150 group-open:rotate-180" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chevron-down"/></svg></summary><div class="pt-sm pr-xl"><p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Tentu. Anda bisa beralih dari paket Starter ke Growth atau Enterprise kapan saja melalui dasbor akun tanpa kehilangan data menu maupun riwayat transaksi yang sudah tercatat.</p></div></details>
@@ -241,7 +241,7 @@
       <section id="cta-harga" class="py-4xl bg-bg-subtle border-t border-border-soft">
         <span id="demo" class="scroll-mt-20" aria-hidden="true"></span>
         <div class="max-w-[1008px] mx-auto px-lg">
-          <div class="rounded-2xl border border-ink bg-bg-cream p-2xl md:p-3xl flex flex-col items-center text-center gap-lg">
+          <div class="rounded-2xl border border-border-soft bg-bg-cream p-2xl md:p-3xl flex flex-col items-center text-center gap-lg shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
             <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-bg-paper border border-dashed border-border-dashed text-text-on-cream font-eyebrow text-eyebrow uppercase">KONSULTASI PAKET</span>
             <h2 data-design-text-token="headline-cta" class="font-headline text-headline-cta-mobile lg:text-headline-cta text-ink text-balance max-w-3xl">Masih bingung menentukan paket yang paling pas?</h2>
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-text-on-cream max-w-prose text-pretty">Diskusikan jumlah meja, alur dapur, dan rencana cabang Anda bersama tim kami untuk mendapatkan rekomendasi paket terbaik.</p>

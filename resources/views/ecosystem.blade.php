@@ -60,7 +60,7 @@
             </div>
           </div>
 
-          <div class="rounded-2xl border border-ink bg-bg-paper p-lg sm:p-2xl flex flex-col gap-xl">
+          <div class="rounded-2xl border border-border-soft bg-bg-paper p-lg sm:p-2xl flex flex-col gap-xl shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
             <div class="flex flex-wrap items-center justify-between gap-md pb-md border-b border-dashed border-border-dashed">
               <div class="flex items-center gap-sm">
                 <span class="w-2xl h-2xl rounded-md bg-primary text-bg inline-flex items-center justify-center shrink-0">
@@ -173,13 +173,13 @@
 
             <div id="ecosystem-filters" class="inline-flex flex-wrap items-center gap-xs p-2xs rounded-full border border-border-soft bg-bg-subtle self-start" role="group" aria-label="Filter status produk">
               <button type="button" data-filter="all" aria-pressed="true" class="filter-tab h-xl px-md rounded-full bg-primary text-bg font-button text-button transition-colors duration-150 tabular-nums focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Semua (7)</button>
-              <button type="button" data-filter="available" aria-pressed="false" class="filter-tab h-xl px-md rounded-full bg-transparent text-ink-soft hover:text-ink font-button text-button transition-colors duration-150 tabular-nums focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Tersedia (3)</button>
-              <button type="button" data-filter="coming-soon" aria-pressed="false" class="filter-tab h-xl px-md rounded-full bg-transparent text-ink-soft hover:text-ink font-button text-button transition-colors duration-150 tabular-nums focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Coming Soon (4)</button>
+              <button type="button" data-filter="available" aria-pressed="false" class="filter-tab h-xl px-md rounded-full bg-transparent text-ink-soft font-button text-button transition-colors duration-150 tabular-nums focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Tersedia (3)</button>
+              <button type="button" data-filter="coming-soon" aria-pressed="false" class="filter-tab h-xl px-md rounded-full bg-transparent text-ink-soft font-button text-button transition-colors duration-150 tabular-nums focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Coming Soon (4)</button>
             </div>
           </div>
 
           <div id="ecosystem-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
-            <article data-status="available" class="solution-card rounded-xl border border-ink bg-bg-paper p-xl flex flex-col gap-md">
+            <article data-status="available" class="solution-card rounded-xl border border-border-soft bg-bg-paper p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-start justify-between gap-sm">
                 <span class="w-2xl h-2xl rounded-md bg-primary text-bg inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-point-of-sale text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg></span>
                 <span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption shrink-0">Tersedia</span>
@@ -199,7 +199,7 @@
               </div>
             </article>
 
-            <article data-status="available" class="solution-card rounded-xl border border-ink bg-bg-cream p-xl flex flex-col gap-md">
+            <article data-status="available" class="solution-card rounded-xl border border-border-soft bg-bg-cream p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-start justify-between gap-sm">
                 <span class="w-2xl h-2xl rounded-md bg-bg border border-ink text-primary inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-wifi text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-wifi"/></svg></span>
                 <span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption shrink-0">Tersedia</span>
@@ -219,7 +219,7 @@
               </div>
             </article>
 
-            <article data-status="available" class="solution-card rounded-xl border border-ink bg-bg p-xl flex flex-col gap-md">
+            <article data-status="available" class="solution-card rounded-xl border border-border-soft bg-bg p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-start justify-between gap-sm">
                 <span class="w-2xl h-2xl rounded-md bg-primary-tint text-primary inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-storefront text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-store"/></svg></span>
                 <span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption shrink-0">Tersedia</span>
@@ -239,7 +239,7 @@
               </div>
             </article>
 
-            <article data-status="coming-soon" class="solution-card rounded-xl border border-border-soft bg-bg-subtle p-xl flex flex-col gap-md">
+            <article data-status="coming-soon" class="solution-card rounded-xl border border-border-soft bg-bg-subtle p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-start justify-between gap-sm">
                 <span class="w-2xl h-2xl rounded-md bg-bg border border-border-soft text-ink-soft inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-local-bar text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-bar"/></svg></span>
                 <span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-bg-cream border border-border-soft text-text-on-cream font-caption text-caption shrink-0">Coming Soon</span>
@@ -257,7 +257,7 @@
               <div class="mt-auto pt-sm"><span data-design-text-token="caption" class="w-full h-2xl px-md rounded-full bg-bg border border-border-soft text-text-muted font-caption text-caption inline-flex items-center justify-center">Dalam Pengembangan · Coming Soon</span></div>
             </article>
 
-            <article data-status="coming-soon" class="solution-card rounded-xl border border-border-soft bg-bg-subtle p-xl flex flex-col gap-md">
+            <article data-status="coming-soon" class="solution-card rounded-xl border border-border-soft bg-bg-subtle p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-start justify-between gap-sm">
                 <span class="w-2xl h-2xl rounded-md bg-bg border border-border-soft text-ink-soft inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-inventory text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-package"/></svg></span>
                 <span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-bg-cream border border-border-soft text-text-on-cream font-caption text-caption shrink-0">Coming Soon</span>
@@ -275,7 +275,7 @@
               <div class="mt-auto pt-sm"><span data-design-text-token="caption" class="w-full h-2xl px-md rounded-full bg-bg border border-border-soft text-text-muted font-caption text-caption inline-flex items-center justify-center">Dalam Pengembangan · Coming Soon</span></div>
             </article>
 
-            <article data-status="coming-soon" class="solution-card rounded-xl border border-border-soft bg-bg-subtle p-xl flex flex-col gap-md">
+            <article data-status="coming-soon" class="solution-card rounded-xl border border-border-soft bg-bg-subtle p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-start justify-between gap-sm">
                 <span class="w-2xl h-2xl rounded-md bg-bg border border-border-soft text-ink-soft inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-wallet text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-wallet"/></svg></span>
                 <span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-bg-cream border border-border-soft text-text-on-cream font-caption text-caption shrink-0">Coming Soon</span>
@@ -293,7 +293,7 @@
               <div class="mt-auto pt-sm"><span data-design-text-token="caption" class="w-full h-2xl px-md rounded-full bg-bg border border-border-soft text-text-muted font-caption text-caption inline-flex items-center justify-center">Dalam Pengembangan · Coming Soon</span></div>
             </article>
 
-            <article data-status="coming-soon" class="solution-card rounded-xl border border-border-soft bg-bg-subtle p-xl flex flex-col gap-md">
+            <article data-status="coming-soon" class="solution-card rounded-xl border border-border-soft bg-bg-subtle p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-start justify-between gap-sm">
                 <span class="w-2xl h-2xl rounded-md bg-bg border border-border-soft text-ink-soft inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-widgets text-title-stat" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-package"/></svg></span>
                 <span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-bg-cream border border-border-soft text-text-on-cream font-caption text-caption shrink-0">Coming Soon</span>
@@ -323,22 +323,22 @@
           </div>
 
           <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-lg items-stretch">
-            <article class="rounded-xl border border-border-soft bg-bg-subtle p-lg flex flex-col gap-sm">
+            <article class="rounded-xl border border-border-soft bg-bg-subtle p-lg flex flex-col gap-sm shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">01</span><svg class="lucide lucide-tune text-title text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chart"/></svg></div>
               <h3 data-design-text-token="title" class="font-title text-title text-ink">Solusi Sesuai Kebutuhan</h3>
               <p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Pilih produk yang paling relevan dengan jenis dan kebutuhan bisnis Anda.</p>
             </article>
-            <article class="rounded-xl border border-border-soft bg-bg-subtle p-lg flex flex-col gap-sm">
+            <article class="rounded-xl border border-border-soft bg-bg-subtle p-lg flex flex-col gap-sm shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">02</span><svg class="lucide lucide-fact-check text-title text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg></div>
               <h3 data-design-text-token="title" class="font-title text-title text-ink">Operasional Lebih Terorganisir</h3>
               <p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Manfaatkan solusi digital untuk membantu mengelola aktivitas bisnis sehari-hari.</p>
             </article>
-            <article class="rounded-xl border border-border-soft bg-bg-subtle p-lg flex flex-col gap-sm">
+            <article class="rounded-xl border border-border-soft bg-bg-subtle p-lg flex flex-col gap-sm shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">03</span><svg class="lucide lucide-dashboard-customize text-title text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chart"/></svg></div>
               <h3 data-design-text-token="title" class="font-title text-title text-ink">Pengelolaan Lebih Mudah</h3>
               <p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Temukan solusi untuk operasional, inventaris, keuangan, dan pelanggan.</p>
             </article>
-            <article class="rounded-xl border border-border-soft bg-bg-subtle p-lg flex flex-col gap-sm">
+            <article class="rounded-xl border border-border-soft bg-bg-subtle p-lg flex flex-col gap-sm shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">04</span><svg class="lucide lucide-trending-up text-title text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chart"/></svg></div>
               <h3 data-design-text-token="title" class="font-title text-title text-ink">Siap Berkembang</h3>
               <p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Jelajahi solusi Athena lainnya seiring berkembangnya kebutuhan bisnis.</p>
@@ -356,19 +356,19 @@
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
-            <article class="rounded-xl border border-border-soft bg-bg p-lg flex flex-col gap-md">
+            <article class="rounded-xl border border-border-soft bg-bg p-lg flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between gap-sm"><span class="w-xl h-xl rounded-md bg-bg-subtle text-ink-soft inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-local-bar text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-bar"/></svg></span><span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-bg-cream border border-border-soft text-text-on-cream font-caption text-caption">Coming Soon</span></div>
               <div class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Athena Bar</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-balance">Solusi pengelolaan operasional bar dan minuman.</p></div>
             </article>
-            <article class="rounded-xl border border-border-soft bg-bg p-lg flex flex-col gap-md">
+            <article class="rounded-xl border border-border-soft bg-bg p-lg flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between gap-sm"><span class="w-xl h-xl rounded-md bg-bg-subtle text-ink-soft inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-inventory text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-package"/></svg></span><span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-bg-cream border border-border-soft text-text-on-cream font-caption text-caption">Coming Soon</span></div>
               <div class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Athena Inventory</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-balance">Solusi pengelolaan stok dan persediaan bisnis.</p></div>
             </article>
-            <article class="rounded-xl border border-border-soft bg-bg p-lg flex flex-col gap-md">
+            <article class="rounded-xl border border-border-soft bg-bg p-lg flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between gap-sm"><span class="w-xl h-xl rounded-md bg-bg-subtle text-ink-soft inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-wallet text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-wallet"/></svg></span><span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-bg-cream border border-border-soft text-text-on-cream font-caption text-caption">Coming Soon</span></div>
               <div class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Athena Finance</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-balance">Solusi pencatatan dan pemantauan keuangan bisnis.</p></div>
             </article>
-            <article class="rounded-xl border border-border-soft bg-bg p-lg flex flex-col gap-md">
+            <article class="rounded-xl border border-border-soft bg-bg p-lg flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between gap-sm"><span class="w-xl h-xl rounded-md bg-bg-subtle text-ink-soft inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-widgets text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-package"/></svg></span><span data-design-text-token="caption" class="px-sm py-2xs rounded-full bg-bg-cream border border-border-soft text-text-on-cream font-caption text-caption">Coming Soon</span></div>
               <div class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Athena Apps</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-balance">Solusi aplikasi digital untuk kebutuhan bisnis.</p></div>
             </article>
@@ -378,7 +378,7 @@
 
       <section aria-label="Mulai bersama Athena Ecosystem" class="py-3xl bg-bg">
         <div class="max-w-[1008px] mx-auto px-lg">
-          <div class="rounded-2xl bg-bg-cream border border-ink p-xl sm:p-3xl flex flex-col items-center text-center gap-lg">
+          <div class="rounded-2xl bg-bg-cream border border-border-soft p-xl sm:p-3xl flex flex-col items-center text-center gap-lg shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
             <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">GET STARTED</span>
             <h2 data-design-text-token="headline-cta" class="font-headline text-headline-cta-mobile lg:text-headline-cta text-ink text-balance max-w-2xl">Bisnis Anda. Solusi yang Tepat. Satu Ekosistem Athena.</h2>
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-text-on-cream max-w-prose text-pretty">Mulai dengan solusi yang Anda butuhkan dan jelajahi berbagai kemungkinan bersama Athena.</p>

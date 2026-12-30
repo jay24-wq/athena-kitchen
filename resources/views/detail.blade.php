@@ -51,7 +51,7 @@
         <section class="pt-md pb-3xl">
             <div class="max-w-[1008px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
                 <div class="lg:col-span-6 flex flex-col gap-md">
-                    <div class="rounded-xl border border-ink bg-bg-paper p-sm">
+                    <div class="rounded-xl border border-border-soft bg-bg-paper p-sm shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                         <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]">
                             <img src="{{ asset($device['image']) }}" alt="{{ $device['name'] }} {{ $device['model'] }}" class="w-full h-full object-cover" fetchpriority="high">
                         </div>
@@ -100,7 +100,7 @@
                         @endforeach
                     </ul>
 
-                    <div class="rounded-xl border border-ink bg-bg-subtle p-lg flex flex-col gap-md">
+                    <div class="rounded-xl border border-border-soft bg-bg-subtle p-lg flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                         <div class="flex flex-wrap items-center justify-between gap-md">
                             <div class="flex items-center gap-sm">
                                 <span data-design-text-token="body-small" class="font-body text-body-small text-ink">Jumlah:</span>
@@ -131,7 +131,7 @@
         <!-- Spesifikasi Teknis & Kompatibilitas -->
         <section class="py-3xl bg-bg-subtle border-y border-border-soft">
             <div class="max-w-[1008px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
-                <div class="lg:col-span-7 rounded-xl border border-ink bg-bg-paper p-lg sm:p-xl flex flex-col gap-md">
+                <div class="lg:col-span-7 rounded-xl border border-border-soft bg-bg-paper p-lg sm:p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                     <div class="flex items-center justify-between gap-sm pb-sm border-b border-border-soft">
                         <div class="flex flex-col gap-2xs">
                             <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-primary">SPESIFIKASI TEKNIS</span>
@@ -151,7 +151,7 @@
                 </div>
 
                 <div class="lg:col-span-5 flex flex-col gap-lg">
-                    <div id="kompatibilitas" class="rounded-xl border border-ink bg-bg p-lg sm:p-xl flex flex-col gap-md">
+                    <div id="kompatibilitas" class="rounded-xl border border-border-soft bg-bg p-lg sm:p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                         <div class="flex flex-col gap-2xs">
                             <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-primary">KOMPATIBILITAS</span>
                             <h3 data-design-text-token="title" class="font-title text-title text-ink">Terhubung di Ekosistem Athena</h3>
@@ -166,7 +166,7 @@
                         </ul>
                     </div>
 
-                    <div class="rounded-xl border border-ink bg-bg-cream p-lg sm:p-xl flex flex-col gap-md">
+                    <div class="rounded-xl border border-border-soft bg-bg-cream p-lg sm:p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                         <div class="flex flex-col gap-2xs">
                             <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-primary">ISI DALAM KOTAK</span>
                             <h3 data-design-text-token="title" class="font-title text-title text-ink">Paket Pembelian Resmi</h3>
@@ -200,7 +200,7 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
                     @foreach ($relatedDevices as $relatedSlug => $relatedDevice)
-                        <article class="bg-bg-subtle text-ink rounded-xl border border-ink p-lg flex flex-col gap-md h-full">
+                        <article class="bg-bg-subtle text-ink rounded-xl border border-border-soft p-lg flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                             <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]">
                                 <img src="{{ asset($relatedDevice['image']) }}" alt="{{ $relatedDevice['name'] }} {{ $relatedDevice['model'] }}" class="w-full h-full object-cover" loading="lazy">
                             </div>

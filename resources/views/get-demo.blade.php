@@ -52,7 +52,7 @@
 
           <!-- Left Column: Demo Request Form -->
           <div class="lg:col-span-7">
-            <div class="rounded-xl border border-ink bg-bg-paper p-xl flex flex-col gap-lg">
+            <div class="rounded-xl border border-border-soft bg-bg-paper p-xl flex flex-col gap-lg shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-col gap-xs">
                 <h2 data-design-text-token="title" class="font-title text-title text-ink">Mari Kenali Bisnis Anda.</h2>
                 <p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Ceritakan sedikit tentang restoran Anda agar kami dapat menyesuaikan sesi demo dengan kebutuhan operasional Anda.</p>
@@ -140,26 +140,26 @@
               </div>
 
               <div class="flex flex-col gap-sm pt-xs">
-                <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md">
+                <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                   <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums shrink-0">01</span>
                   <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">Tur Produk Langsung</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Jelajahi tampilan POS, proses pesanan, dan pengelolaan operasional melalui demonstrasi sistem.</p></div>
                 </div>
-                <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md">
+                <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                   <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums shrink-0">02</span>
                   <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">Demonstrasi Alur Kerja Dapur</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Lihat bagaimana pesanan diterima, diproses di dapur, dan diperbarui statusnya.</p></div>
                 </div>
-                <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md">
+                <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                   <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums shrink-0">03</span>
                   <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">Diskusi Kebutuhan Bisnis</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Diskusikan kebutuhan bisnis, jumlah outlet, dan tantangan operasional yang sedang dihadapi.</p></div>
                 </div>
-                <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md">
+                <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                   <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums shrink-0">04</span>
                   <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">Rekomendasi Paket yang Tepat</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Dapatkan rekomendasi solusi dan paket yang sesuai dengan kebutuhan bisnis.</p></div>
                 </div>
               </div>
             </div>
 
-            <div class="rounded-xl border border-ink bg-bg-cream p-lg flex flex-col gap-md">
+            <div class="rounded-xl border border-border-soft bg-bg-cream p-lg flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-col items-start gap-xs">
                 <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-on-cream">BUTUH BANTUAN?</span>
                 <h2 data-design-text-token="title" class="font-title text-title text-ink">Lebih Suka Berbicara Langsung?</h2>
@@ -167,7 +167,7 @@
               </div>
 
               <div class="flex flex-col gap-sm pt-xs border-t border-dashed border-border-dashed">
-                <a href="https://wa.me/6283176959545" target="_blank" rel="noopener noreferrer" class="p-sm rounded-lg border border-ink bg-bg-paper hover:bg-primary-tint transition-colors duration-150 flex items-center justify-between gap-sm">
+                <a href="https://wa.me/6283176959545" target="_blank" rel="noopener noreferrer" class="p-sm rounded-lg border border-border-soft bg-bg-paper hover:bg-primary-tint transition-colors duration-150 flex items-center justify-between gap-sm">
                   <div class="flex items-center gap-sm min-w-0">
                     <span class="w-xl h-xl rounded-full bg-primary-tint text-primary inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-message-circle text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-message-circle"/></svg></span>
                     <div class="flex flex-col min-w-0"><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">WhatsApp</span><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">+62 831-7695-9545</span></div>
@@ -175,7 +175,7 @@
                   <span data-design-text-token="button" class="font-button text-button text-primary shrink-0">Chat tim kami →</span>
                 </a>
 
-                <a href="mailto:codebasedigitalsolutions@gmail.com" class="p-sm rounded-lg border border-ink bg-bg-paper hover:bg-primary-tint transition-colors duration-150 flex items-center justify-between gap-sm">
+                <a href="mailto:codebasedigitalsolutions@gmail.com" class="p-sm rounded-lg border border-border-soft bg-bg-paper hover:bg-primary-tint transition-colors duration-150 flex items-center justify-between gap-sm">
                   <div class="flex items-center gap-sm min-w-0">
                     <span class="w-xl h-xl rounded-full bg-primary-tint text-primary inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-mail text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-mail"/></svg></span>
                     <div class="flex flex-col min-w-0"><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Email</span><span data-design-text-token="data" class="font-data text-data text-ink truncate">codebasedigitalsolutions@gmail.com</span></div>

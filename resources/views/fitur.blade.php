@@ -84,7 +84,7 @@
           <!-- Navigasi Kategori Fitur -->
           <nav aria-label="Navigasi kategori fitur" class="w-full pt-xl">
             <div class="flex flex-wrap items-center justify-center gap-xs">
-              <a href="#fitur-pos" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-ink bg-bg text-ink font-button text-button hover:bg-primary-tint hover:text-primary transition-colors duration-150">
+              <a href="#fitur-pos" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-border-soft bg-bg text-ink font-button text-button hover:bg-primary-tint hover:text-primary transition-colors duration-150">
                 <svg class="lucide lucide-receipt-text text-body text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg>
                 <span data-design-text-token="button">Point of Sale</span>
               </a>
@@ -155,7 +155,7 @@
 
           <!-- Visual Column: POS Interface Mockup -->
           <div class="lg:col-span-7">
-            <div class="rounded-xl border border-ink bg-bg-subtle p-md flex flex-col gap-md">
+            <div class="rounded-xl border border-border-soft bg-bg-subtle p-md flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <!-- Mockup Top Bar -->
               <div class="flex items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
@@ -175,7 +175,7 @@
                   </div>
 
                   <div class="grid grid-cols-2 gap-sm">
-                    <button type="button" data-pos-add="Kopi Susu Aren" data-pos-price="28000" data-cat="kopi" class="pos-menu-item text-left p-sm rounded-lg border border-ink bg-bg hover:bg-primary-tint transition-colors duration-150 flex flex-col gap-2xs">
+                    <button type="button" data-pos-add="Kopi Susu Aren" data-pos-price="28000" data-cat="kopi" class="pos-menu-item text-left p-sm rounded-lg border border-border-soft bg-bg hover:border-ink hover:bg-primary-tint transition-colors duration-150 flex flex-col gap-2xs">
                       <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Kopi</span>
                       <span data-design-text-token="body" class="font-body text-body text-ink">Kopi Susu Aren</span>
                       <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums pt-2xs">Rp28.000</span>
@@ -202,7 +202,7 @@
                 </div>
 
                 <!-- Receipt / Order Cart -->
-                <div class="md:col-span-5 rounded-lg border border-ink bg-bg-paper p-md flex flex-col gap-sm">
+                <div class="md:col-span-5 rounded-lg border border-border-soft bg-bg-paper p-md flex flex-col gap-sm">
                   <div class="flex items-center justify-between border-b border-dashed border-border-dashed pb-xs">
                     <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-ink">KERANJANG · MEJA 04</span>
                     <span data-design-text-token="data" class="font-data text-data text-text-muted tabular-nums">#AK-2048</span>
@@ -255,7 +255,7 @@
         <div class="max-w-[1008px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
           <!-- Visual Column: KDS Ticket Cards -->
           <div class="lg:col-span-7 order-2 lg:order-1">
-            <div class="rounded-xl border border-ink bg-bg p-md flex flex-col gap-md">
+            <div class="rounded-xl border border-border-soft bg-bg p-md flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-chef-hat text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chef-hat"/></svg>
@@ -268,7 +268,7 @@
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
                 <!-- Ticket 1: In Progress -->
-                <article class="rounded-lg border border-ink bg-bg-paper overflow-hidden flex flex-col">
+                <article class="rounded-lg border border-border-soft bg-bg-paper overflow-hidden flex flex-col">
                   <div class="h-xs w-full bg-accent-saffron"></div>
                   <div class="p-md flex flex-col gap-sm flex-1">
                     <div class="flex items-center justify-between gap-xs">
@@ -297,7 +297,7 @@
                 </article>
 
                 <!-- Ticket 2: Ready / Next -->
-                <article class="rounded-lg border border-ink bg-bg-paper overflow-hidden flex flex-col">
+                <article class="rounded-lg border border-border-soft bg-bg-paper overflow-hidden flex flex-col">
                   <div class="h-xs w-full bg-primary"></div>
                   <div class="p-md flex flex-col gap-sm flex-1">
                     <div class="flex items-center justify-between gap-xs">
@@ -376,7 +376,7 @@
 
           <!-- Visual Column: Menu Management Dashboard -->
           <div class="lg:col-span-7">
-            <div class="rounded-xl border border-ink bg-bg-subtle p-md flex flex-col gap-md">
+            <div class="rounded-xl border border-border-soft bg-bg-subtle p-md flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-utensils text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-utensils"/></svg>
@@ -389,7 +389,7 @@
               </div>
 
               <!-- Menu Table -->
-              <div class="rounded-lg border border-ink bg-bg overflow-x-auto">
+              <div class="rounded-lg border border-border-soft bg-bg overflow-x-auto">
                 <table class="w-full text-left border-collapse">
                   <thead>
                     <tr class="border-b border-border-soft bg-bg-paper">
@@ -437,7 +437,7 @@
         <div class="max-w-[1008px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
           <!-- Visual Column: Order Management List -->
           <div class="lg:col-span-7 order-2 lg:order-1">
-            <div class="rounded-xl border border-ink bg-bg p-md flex flex-col gap-md">
+            <div class="rounded-xl border border-border-soft bg-bg p-md flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-receipt-text text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg>
@@ -451,7 +451,7 @@
 
               <div class="flex flex-col gap-sm">
                 <!-- Order Row 1 -->
-                <div class="p-md rounded-lg border border-ink bg-bg-paper flex flex-wrap items-center justify-between gap-sm">
+                <div class="p-md rounded-lg border border-border-soft bg-bg-paper flex flex-wrap items-center justify-between gap-sm">
                   <div class="flex flex-col gap-2xs">
                     <div class="flex items-center gap-xs"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">#AK-2048</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Meja 04 · 3 Item</span></div>
                     <span data-design-text-token="body-small" class="font-body text-body-small text-ink">2× Kopi Susu Aren, 1× Nasi Goreng Kampung</span>
@@ -517,9 +517,9 @@
 
           <!-- Visual Column: POS Checkout Mockup -->
           <div class="lg:col-span-7">
-            <div class="rounded-xl border border-ink bg-bg-subtle p-md grid grid-cols-1 md:grid-cols-12 gap-md">
+            <div class="rounded-xl border border-border-soft bg-bg-subtle p-md grid grid-cols-1 md:grid-cols-12 gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <!-- Receipt Summary -->
-              <div class="md:col-span-6 rounded-lg border border-ink bg-bg-paper p-md flex flex-col gap-sm">
+              <div class="md:col-span-6 rounded-lg border border-border-soft bg-bg-paper p-md flex flex-col gap-sm">
                 <div class="flex items-center justify-between border-b border-dashed border-border-dashed pb-xs">
                   <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-ink">RINGKASAN TAGIHAN</span>
                   <span data-design-text-token="data" class="font-data text-data text-text-muted tabular-nums">#AK-2048</span>
@@ -536,7 +536,7 @@
               </div>
 
               <!-- Payment Method Selector -->
-              <div class="md:col-span-6 rounded-lg border border-ink bg-bg p-md flex flex-col gap-sm">
+              <div class="md:col-span-6 rounded-lg border border-border-soft bg-bg p-md flex flex-col gap-sm">
                 <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-muted">PILIH METODE PEMBAYARAN</span>
 
                 <div class="grid grid-cols-1 gap-xs">
@@ -581,7 +581,7 @@
         <div class="max-w-[1008px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
           <!-- Visual Column: Analytics Dashboard -->
           <div class="lg:col-span-7 order-2 lg:order-1">
-            <div class="rounded-xl border border-ink bg-bg p-md flex flex-col gap-md">
+            <div class="rounded-xl border border-border-soft bg-bg p-md flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-chart-no-axes-column-increasing text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chart"/></svg>
@@ -592,7 +592,7 @@
 
               <!-- KPI Row -->
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-sm">
-                <div class="p-md rounded-lg border border-ink bg-bg-paper flex flex-col gap-2xs">
+                <div class="p-md rounded-lg border border-border-soft bg-bg-paper flex flex-col gap-2xs">
                   <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Total Penjualan</span>
                   <span data-design-text-token="title-stat" class="font-title text-title-stat text-ink tabular-nums">Rp14,8 jt</span>
                   <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">+12,4% vs pekan lalu</span>
@@ -636,7 +636,7 @@
 
           <!-- Copy Column -->
           <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col items-start gap-md">
-            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">LAPORAN &amp; ANALITIK</span>
+            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">LAPORAN & ANALITIK</span>
             <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">Pahami Angka Anda. Kembangkan Bisnis.</h2>
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">Ubah transaksi harian menjadi wawasan yang membantu Anda mengambil keputusan lebih tepat.</p>
             <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Pahami perkembangan bisnis melalui laporan penjualan yang mudah dibaca.</p>
@@ -671,7 +671,7 @@
 
           <!-- Visual Column: Staff Management Dashboard -->
           <div class="lg:col-span-7">
-            <div class="rounded-xl border border-ink bg-bg-subtle p-md flex flex-col gap-md">
+            <div class="rounded-xl border border-border-soft bg-bg-subtle p-md flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-users-round text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-users-round"/></svg>
@@ -681,7 +681,7 @@
               </div>
 
               <div class="flex flex-col gap-sm">
-                <div class="p-md rounded-lg border border-ink bg-bg-paper flex flex-wrap items-center justify-between gap-sm">
+                <div class="p-md rounded-lg border border-border-soft bg-bg-paper flex flex-wrap items-center justify-between gap-sm">
                   <div class="flex items-center gap-sm">
                     <span class="w-xl h-xl rounded-full bg-primary-tint text-primary font-title text-body inline-flex items-center justify-center shrink-0">RN</span>
                     <div class="flex flex-col"><span data-design-text-token="body" class="font-body text-body text-ink">Raka Nugraha</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Akses penuh laporan, menu &amp; pengaturan tim</span></div>
@@ -713,7 +713,7 @@
       <!-- Bottom CTA Section -->
       <section id="cta-fitur" class="py-4xl bg-bg-subtle border-t border-border-soft">
         <div class="max-w-[1008px] mx-auto px-lg">
-          <div class="rounded-2xl border border-ink bg-bg-cream p-2xl md:p-3xl flex flex-col items-center text-center gap-lg">
+          <div class="rounded-2xl border border-border-soft bg-bg-cream p-2xl md:p-3xl flex flex-col items-center text-center gap-lg shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
             <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-bg-paper border border-dashed border-border-dashed text-text-on-cream font-eyebrow text-eyebrow uppercase">MULAI BERSAMA ATHENAKITCHEN</span>
             <h2 data-design-text-token="headline-cta" class="font-headline text-headline-cta-mobile lg:text-headline-cta text-ink text-balance max-w-3xl">Siap mencoba seluruh fitur di kedai Anda?</h2>
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-text-on-cream max-w-prose text-pretty">

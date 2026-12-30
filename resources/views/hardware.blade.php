@@ -73,7 +73,7 @@
           </div>
 
           <!-- Hero Hardware Visual -->
-          <div class="w-full mt-xl rounded-xl border border-ink bg-bg-paper p-sm">
+          <div class="w-full mt-xl rounded-xl border border-border-soft bg-bg-paper p-sm shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
             <img src="image/hw1.webp" alt="Perangkat POS modern di meja kasir kafe: terminal layar sentuh, printer struk thermal, dan laci kasir" class="w-full h-[260px] sm:h-[420px] object-cover rounded-lg" data-stitch-original-src="733363b8e4760c9a===../../images/hero_hardware_pos.jpg">
           </div>
         </div>
@@ -96,11 +96,11 @@
               <div class="md:col-span-8 relative">
                 <label for="hardware-search" class="sr-only">Cari perangkat</label>
                 <svg class="lucide lucide-search text-text-muted text-title absolute left-md top-1/2 -translate-y-1/2 pointer-events-none" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-search"/></svg>
-                <input id="hardware-search" type="search" placeholder="Cari perangkat berdasarkan nama atau model..." class="w-full h-2xl pl-[44px] pr-md rounded-md border border-ink bg-bg text-ink font-body text-body placeholder:text-text-muted focus:border-primary focus:ring-1 focus:ring-primary">
+                <input id="hardware-search" type="search" placeholder="Cari perangkat berdasarkan nama atau model..." class="w-full h-2xl pl-[44px] pr-md rounded-md border border-border-soft bg-bg text-ink font-body text-body placeholder:text-text-muted focus:border-primary focus:ring-1 focus:ring-primary">
               </div>
               <div class="md:col-span-4">
                 <label for="hardware-sort" class="sr-only">Urutkan perangkat</label>
-                <select id="hardware-sort" class="w-full h-2xl px-md rounded-md border border-ink bg-bg text-ink font-body text-body focus:border-primary focus:ring-1 focus:ring-primary">
+                <select id="hardware-sort" class="w-full h-2xl px-md rounded-md border border-border-soft bg-bg text-ink font-body text-body focus:border-primary focus:ring-1 focus:ring-primary">
                   <option value="default">Urutkan: Default</option>
                   <option value="price-asc">Harga: Terendah ke Tertinggi</option>
                   <option value="price-desc">Harga: Tertinggi ke Terendah</option>
@@ -111,20 +111,20 @@
 
             <!-- Category Filter Pills -->
             <div id="hardware-filters" class="flex flex-wrap items-center gap-xs" role="group" aria-label="Filter kategori perangkat">
-              <button type="button" data-category="all" aria-pressed="true" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-ink bg-primary text-bg font-button text-button transition-colors duration-150">Semua Perangkat</button>
-              <button type="button" data-category="Terminal POS" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-ink bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Terminal POS</button>
-              <button type="button" data-category="Printer Struk" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-ink bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Printer Struk</button>
-              <button type="button" data-category="Laci Kasir" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-ink bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Laci Kasir</button>
-              <button type="button" data-category="Pemindai Barcode" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-ink bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Pemindai Barcode</button>
-              <button type="button" data-category="Layar Dapur" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-ink bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Layar Dapur</button>
-              <button type="button" data-category="Aksesori" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-ink bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Aksesori</button>
+              <button type="button" data-category="all" aria-pressed="true" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-border-soft bg-primary text-bg font-button text-button transition-colors duration-150">Semua Perangkat</button>
+              <button type="button" data-category="Terminal POS" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-border-soft bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Terminal POS</button>
+              <button type="button" data-category="Printer Struk" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-border-soft bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Printer Struk</button>
+              <button type="button" data-category="Laci Kasir" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-border-soft bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Laci Kasir</button>
+              <button type="button" data-category="Pemindai Barcode" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-border-soft bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Pemindai Barcode</button>
+              <button type="button" data-category="Layar Dapur" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-border-soft bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Layar Dapur</button>
+              <button type="button" data-category="Aksesori" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-xs rounded-full border border-border-soft bg-bg-paper text-ink hover:bg-primary-tint font-button text-button transition-colors duration-150">Aksesori</button>
             </div>
           </div>
 
           <!-- Product Grid -->
           <div id="hardware-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
             <!-- 1. Touchscreen POS Terminal -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Terminal POS" data-name="Touchscreen POS Terminal Athena Pro T2" data-price="8900000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-ink p-lg flex flex-col gap-md h-full">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Terminal POS" data-name="Touchscreen POS Terminal Athena Pro T2" data-price="8900000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-border-soft p-lg flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]"><img src="image/hw2.webp" alt="Touchscreen POS Terminal Athena Pro T2" class="w-full h-full object-cover" data-stitch-original-src="9c1dace3b5cf3a07===../../images/hardware_terminal.jpg"></div>
               <div class="flex items-center justify-between gap-xs"><span data-design-text-token="caption" class="inline-flex items-center px-xs py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption">Terminal POS</span><span data-design-text-token="data" class="font-data text-data text-primary">Stok Tersedia</span></div>
               <header class="flex flex-col gap-2xs">
@@ -142,7 +142,7 @@
             </article>
 
             <!-- 2. Tablet POS -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Terminal POS" data-name="Tablet POS Athena Tab S10" data-price="3250000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-ink p-lg flex flex-col gap-md h-full">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Terminal POS" data-name="Tablet POS Athena Tab S10" data-price="3250000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-border-soft p-lg flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]"><img src="image/hw3.webp" alt="Tablet POS Athena Tab S10" class="w-full h-full object-cover" data-stitch-original-src="bbf2c6609aaadbf9===../../images/hardware_tablet_pos.jpg"></div>
               <div class="flex items-center justify-between gap-xs"><span data-design-text-token="caption" class="inline-flex items-center px-xs py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption">Terminal POS</span><span data-design-text-token="data" class="font-data text-data text-primary">Stok Tersedia</span></div>
               <header class="flex flex-col gap-2xs">
@@ -157,7 +157,7 @@
             </article>
 
             <!-- 3. Thermal Receipt Printer -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Printer Struk" data-name="Thermal Receipt Printer Athena Print T80" data-price="1450000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-ink p-lg flex flex-col gap-md h-full">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Printer Struk" data-name="Thermal Receipt Printer Athena Print T80" data-price="1450000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-border-soft p-lg flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]"><img src="image/hw4.webp" alt="Thermal Receipt Printer Athena Print T80" class="w-full h-full object-cover" data-stitch-original-src="177e1959875c04c6===../../images/hardware_printer.jpg"></div>
               <div class="flex items-center justify-between gap-xs"><span data-design-text-token="caption" class="inline-flex items-center px-xs py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption">Printer Struk</span><span data-design-text-token="data" class="font-data text-data text-primary">Stok Tersedia</span></div>
               <header class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Thermal Receipt Printer</h3><p data-design-text-token="data" class="font-data text-data text-text-muted">Athena Print T80</p><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted pt-2xs">Cetak struk pelanggan 80mm berkecepatan 250 mm/detik dengan pemotong otomatis, USB, LAN, dan Bluetooth.</p></header>
@@ -165,7 +165,7 @@
             </article>
 
             <!-- 4. Kitchen Printer -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Printer Struk" data-name="Kitchen Printer Athena Impact K76" data-price="2350000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-ink p-lg flex flex-col gap-md h-full">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Printer Struk" data-name="Kitchen Printer Athena Impact K76" data-price="2350000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-border-soft p-lg flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]"><img src="image/hw5.webp" alt="Kitchen Printer Athena Impact K76" class="w-full h-full object-cover" data-stitch-original-src="66b432a06352e6bc===../../images/hardware_kitchen_printer.jpg"></div>
               <div class="flex items-center justify-between gap-xs"><span data-design-text-token="caption" class="inline-flex items-center px-xs py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption">Printer Struk</span><span data-design-text-token="data" class="font-data text-data text-primary">Stok Tersedia</span></div>
               <header class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Kitchen Printer</h3><p data-design-text-token="data" class="font-data text-data text-text-muted">Athena Impact K76</p><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted pt-2xs">Printer khusus area dapur yang tahan suhu panas dan uap, dilengkapi bel penanda pesanan baru.</p></header>
@@ -173,7 +173,7 @@
             </article>
 
             <!-- 5. Cash Drawer -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Laci Kasir" data-name="Cash Drawer Athena CD-410" data-price="490000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-ink p-lg flex flex-col gap-md h-full">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Laci Kasir" data-name="Cash Drawer Athena CD-410" data-price="490000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-border-soft p-lg flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]"><img src="image/hw6.webp" alt="Cash Drawer Athena CD-410" class="w-full h-full object-cover" data-stitch-original-src="a056fb0ad4f3509a===../../images/hardware_cash_drawer.jpg"></div>
               <div class="flex items-center justify-between gap-xs"><span data-design-text-token="caption" class="inline-flex items-center px-xs py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption">Laci Kasir</span><span data-design-text-token="data" class="font-data text-data text-primary">Stok Tersedia</span></div>
               <header class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Cash Drawer</h3><p data-design-text-token="data" class="font-data text-data text-text-muted">Athena Drawer CD-410</p><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted pt-2xs">Penyimpanan uang tunai berbahan baja dengan 5 slot uang kertas, 8 slot koin, dan koneksi RJ11 ke printer.</p></header>
@@ -181,7 +181,7 @@
             </article>
 
             <!-- 6. Barcode Scanner -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Pemindai Barcode" data-name="Barcode Scanner Athena Scan 2D" data-price="750000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-ink p-lg flex flex-col gap-md h-full">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Pemindai Barcode" data-name="Barcode Scanner Athena Scan 2D" data-price="750000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-border-soft p-lg flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]"><img src="image/hw7.webp" alt="Barcode Scanner Athena Scan 2D Wireless" class="w-full h-full object-cover" data-stitch-original-src="444bbd7273f7043f===../../images/hardware_barcode_scanner.jpg"></div>
               <div class="flex items-center justify-between gap-xs"><span data-design-text-token="caption" class="inline-flex items-center px-xs py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption">Pemindai Barcode</span><span data-design-text-token="data" class="font-data text-data text-primary">Stok Tersedia</span></div>
               <header class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Barcode Scanner</h3><p data-design-text-token="data" class="font-data text-data text-text-muted">Athena Scan 2D Wireless</p><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted pt-2xs">Pindai barcode 1D, 2D, dan QR voucher cepat dengan koneksi nirkabel 2,4 GHz serta dudukan pengisi daya.</p></header>
@@ -189,7 +189,7 @@
             </article>
 
             <!-- 7. Kitchen Display Monitor -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Layar Dapur" data-name="Kitchen Display Monitor Athena KDS 15" data-price="4200000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-ink p-lg flex flex-col gap-md h-full">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Layar Dapur" data-name="Kitchen Display Monitor Athena KDS 15" data-price="4200000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-border-soft p-lg flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]"><img src="image/hw8.webp" alt="Kitchen Display Monitor Athena KDS 15" class="w-full h-full object-cover" data-stitch-original-src="e5bfb8b73c03d715===../../images/hardware_kds_monitor.jpg"></div>
               <div class="flex items-center justify-between gap-xs"><span data-design-text-token="caption" class="inline-flex items-center px-xs py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption">Layar Dapur</span><span data-design-text-token="data" class="font-data text-data text-accent-time">Stok Terbatas</span></div>
               <header class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Kitchen Display Monitor</h3><p data-design-text-token="data" class="font-data text-data text-text-muted">Athena KDS Display 15</p><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted pt-2xs">Monitor 15,6 inci tahan percikan minyak untuk menampilkan antrean pesanan dapur lengkap dengan timer masak.</p></header>
@@ -197,7 +197,7 @@
             </article>
 
             <!-- 8. Tablet Stand -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Aksesori" data-name="Tablet Stand Athena Swivel 360" data-price="275000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-ink p-lg flex flex-col gap-md h-full">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Aksesori" data-name="Tablet Stand Athena Swivel 360" data-price="275000" class="hardware-card bg-bg-subtle text-ink rounded-xl border border-border-soft p-lg flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="rounded-lg bg-bg border border-border-soft overflow-hidden aspect-[4/3]"><img src="image/hw9.webp" alt="Tablet Stand Athena Swivel 360" class="w-full h-full object-cover" data-stitch-original-src="3f57e2de072a7b46===../../images/hardware_tablet_stand.jpg"></div>
               <div class="flex items-center justify-between gap-xs"><span data-design-text-token="caption" class="inline-flex items-center px-xs py-2xs rounded-full bg-primary-tint text-primary font-caption text-caption">Aksesori</span><span data-design-text-token="data" class="font-data text-data text-primary">Stok Tersedia</span></div>
               <header class="flex flex-col gap-2xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Tablet Stand</h3><p data-design-text-token="data" class="font-data text-data text-text-muted">Athena Swivel Stand 360</p><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted pt-2xs">Dudukan tablet aluminium yang dapat diputar 360 derajat dengan jalur kabel tersembunyi untuk kasir berbasis tablet.</p></header>
@@ -218,7 +218,7 @@
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-3 gap-lg items-stretch">
-            <article class="bg-bg rounded-xl border border-ink p-xl flex flex-col gap-md h-full">
+            <article class="bg-bg rounded-xl border border-border-soft p-xl flex flex-col gap-md h-full">
               <div class="flex items-center justify-between"><span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">01</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Kafe Kecil &amp; Gerai</span></div>
               <div class="flex flex-col gap-xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Konfigurasi Pemula</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Semua yang dibutuhkan untuk mulai mencatat pesanan dan memproses pembayaran dengan rapi.</p></div>
               <div class="pt-sm border-t border-dashed border-border-dashed flex flex-col gap-xs">
@@ -232,7 +232,7 @@
               <div class="mt-auto pt-md"><a href="https://wa.me/6283176959545" class="w-full inline-flex items-center justify-center gap-xs h-2xl px-lg rounded-full bg-transparent text-ink border border-ink font-button text-button hover:bg-primary-tint transition-colors duration-150"><span data-design-text-token="button">Hubungi Kami</span></a></div>
             </article>
 
-            <article class="bg-bg-paper rounded-xl border-2 border-primary p-xl flex flex-col gap-md h-full">
+            <article class="bg-bg-paper rounded-xl border-2 border-primary p-xl flex flex-col gap-md h-full shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between gap-xs"><span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums whitespace-nowrap">02 · Populer</span><span data-design-text-token="caption" class="font-caption text-caption text-primary text-right min-w-0">Restoran &amp; Kafe Ramai</span></div>
               <div class="flex flex-col gap-xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Konfigurasi Restoran</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Lengkapi meja kasir dan area dapur dengan perangkat esensial agar alur pelayanan tetap lancar di jam sibuk.</p></div>
               <div class="pt-sm border-t border-dashed border-border-dashed flex flex-col gap-xs">
@@ -247,7 +247,7 @@
               <div class="mt-auto pt-md"><a href="https://wa.me/6283176959545" class="w-full inline-flex items-center justify-center gap-xs h-2xl px-lg rounded-full bg-primary text-bg font-button text-button hover:bg-primary-surface transition-colors duration-150"><span data-design-text-token="button">Hubungi Kami</span></a></div>
             </article>
 
-            <article class="bg-bg rounded-xl border border-ink p-xl flex flex-col gap-md h-full">
+            <article class="bg-bg rounded-xl border border-border-soft p-xl flex flex-col gap-md h-full">
               <div class="flex items-center justify-between"><span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">03</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Jaringan Restoran</span></div>
               <div class="flex flex-col gap-xs"><h3 data-design-text-token="title" class="font-title text-title text-ink">Konfigurasi Multi-Outlet</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-balance">Bangun standar perangkat keras yang seragam di berbagai lokasi cabang restoran Anda.</p></div>
               <div class="pt-sm border-t border-dashed border-border-dashed flex flex-col gap-xs">
@@ -274,10 +274,10 @@
               <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">KOMPATIBILITAS PERANGKAT</span>
               <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">Perangkat yang Menyesuaikan Alur Kerja Anda.</h2>
               <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Temukan perangkat yang kompatibel dan bangun konfigurasi terbaik untuk Athena Kitchen POS di kedai atau restoran Anda.</p>
-              <a href="#faq-perangkat" class="inline-flex items-center justify-center gap-xs h-2xl px-lg rounded-full bg-primary text-bg font-button text-button hover:bg-primary-surface transition-colors duration-150"><span data-design-text-token="button">Cek Kompatibilitas →</span></a>
+              <a href="#faq-perangkat" class="inline-flex items-center justify-center gap-xs h-2xl px-lg rounded-full bg-primary text-bg font-button text-button hover:bg-primary-surface transition-colors duration-150"><span data-design-text-token="button">Cek Kompatibilitas</span></a>
             </div>
 
-            <div class="lg:col-span-6 rounded-xl bg-bg-paper border border-ink p-xl flex flex-col gap-md">
+            <div class="lg:col-span-6 rounded-xl bg-bg-paper border border-border-soft p-xl flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex items-center justify-between pb-sm border-b border-dashed border-border-dashed"><span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-primary">RINGKASAN DUKUNGAN</span><span data-design-text-token="data" class="font-data text-data text-ink">POS · PRINTER · JARINGAN</span></div>
               <div class="grid grid-cols-2 gap-sm">
                 <div class="rounded-lg bg-bg border border-border-soft p-sm flex items-center gap-xs"><svg class="lucide lucide-tablet-smartphone text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-tablet-smartphone"/></svg><span data-design-text-token="body-small" class="font-body text-body-small text-ink">Android 10+ &amp; iPadOS</span></div>
@@ -289,10 +289,10 @@
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-lg items-stretch">
-            <article class="bg-bg-subtle rounded-xl border border-ink p-lg flex flex-col gap-xs"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">01</span><h3 data-design-text-token="title" class="font-title text-title text-ink">Perangkat yang Didukung</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Berjalan lancar di tablet Android, iPad, terminal kasir layar sentuh, serta browser modern di komputer kasir atau laptop.</p></article>
-            <article class="bg-bg-subtle rounded-xl border border-ink p-lg flex flex-col gap-xs"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">02</span><h3 data-design-text-token="title" class="font-title text-title text-ink">Konektivitas</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Mendukung koneksi kabel USB, Ethernet (LAN) untuk kestabilan stasiun dapur, serta Bluetooth dan WiFi sesuai dukungan perangkat.</p></article>
-            <article class="bg-bg-subtle rounded-xl border border-ink p-lg flex flex-col gap-xs"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">03</span><h3 data-design-text-token="title" class="font-title text-title text-ink">Kompatibilitas Printer</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Kompatibel dengan printer thermal 58mm/80mm dan printer dapur berstandar ESC/POS dari Epson, Star Micronics, serta seri Athena Print.</p></article>
-            <article class="bg-bg-subtle rounded-xl border border-ink p-lg flex flex-col gap-xs"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">04</span><h3 data-design-text-token="title" class="font-title text-title text-ink">Persyaratan Konfigurasi</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Membutuhkan jaringan WiFi atau LAN lokal yang stabil agar kasir dan printer dapur terhubung, disertai panduan instalasi langkah demi langkah.</p></article>
+            <article class="bg-bg-subtle rounded-xl border border-border-soft p-lg flex flex-col gap-xs shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">01</span><h3 data-design-text-token="title" class="font-title text-title text-ink">Perangkat yang Didukung</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Berjalan lancar di tablet Android, iPad, terminal kasir layar sentuh, serta browser modern di komputer kasir atau laptop.</p></article>
+            <article class="bg-bg-subtle rounded-xl border border-border-soft p-lg flex flex-col gap-xs shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">02</span><h3 data-design-text-token="title" class="font-title text-title text-ink">Konektivitas</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Mendukung koneksi kabel USB, Ethernet (LAN) untuk kestabilan stasiun dapur, serta Bluetooth dan WiFi sesuai dukungan perangkat.</p></article>
+            <article class="bg-bg-subtle rounded-xl border border-border-soft p-lg flex flex-col gap-xs shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">03</span><h3 data-design-text-token="title" class="font-title text-title text-ink">Kompatibilitas Printer</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Kompatibel dengan printer thermal 58mm/80mm dan printer dapur berstandar ESC/POS dari Epson, Star Micronics, serta seri Athena Print.</p></article>
+            <article class="bg-bg-subtle rounded-xl border border-border-soft p-lg flex flex-col gap-xs shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]"><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">04</span><h3 data-design-text-token="title" class="font-title text-title text-ink">Persyaratan Konfigurasi</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted">Membutuhkan jaringan WiFi atau LAN lokal yang stabil agar kasir dan printer dapur terhubung, disertai panduan instalasi langkah demi langkah.</p></article>
           </div>
         </div>
       </section>
@@ -306,7 +306,7 @@
             <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Semua yang perlu Anda ketahui tentang memilih dan menyiapkan perangkat keras POS untuk bisnis kuliner Anda.</p>
           </div>
 
-          <div class="w-full max-w-3xl mx-auto bg-bg rounded-xl border border-ink p-lg sm:p-xl">
+          <div class="w-full max-w-3xl mx-auto bg-bg rounded-xl border border-border-soft p-lg sm:p-xl">
             <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="divide-y divide-border-soft">
               <details class="group py-md" open><summary class="flex items-center justify-between gap-md cursor-pointer list-none font-body text-body-lead text-ink hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span data-design-text-token="body-lead">Apakah saya memerlukan perangkat khusus untuk menggunakan Athena Kitchen POS?</span><svg class="lucide lucide-chevron-down text-text-muted transition-transform duration-150 group-open:rotate-180" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chevron-down"/></svg></summary><div class="pt-sm pr-xl"><p data-design-text-token="body" class="font-body text-body text-text-muted">Tidak harus. Anda bisa memulai dengan tablet Android, iPad, atau komputer kasir yang sudah ada, lalu menambahkan printer struk atau layar dapur sesuai kebutuhan operasional.</p></div></details>
               <details class="group py-md"><summary class="flex items-center justify-between gap-md cursor-pointer list-none font-body text-body-lead text-ink hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span data-design-text-token="body-lead">Bisakah saya menggunakan perangkat POS yang sudah saya miliki?</span><svg class="lucide lucide-chevron-down text-text-muted transition-transform duration-150 group-open:rotate-180" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chevron-down"/></svg></summary><div class="pt-sm pr-xl"><p data-design-text-token="body" class="font-body text-body text-text-muted">Bisa, selama perangkat memenuhi versi sistem operasi minimum dan printer menggunakan standar perintah ESC/POS melalui koneksi USB, LAN, atau Bluetooth.</p></div></details>
@@ -323,7 +323,7 @@
       <section id="cta-perangkat" class="py-4xl">
         <span id="demo" class="scroll-mt-20" aria-hidden="true"></span>
         <div class="max-w-[1008px] mx-auto px-lg">
-          <div class="rounded-2xl bg-bg-cream border border-ink p-xl sm:p-3xl flex flex-col items-center text-center gap-lg">
+          <div class="rounded-2xl bg-bg-cream border border-border-soft p-xl sm:p-3xl flex flex-col items-center text-center gap-lg shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
             <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">KONSULTASI PERANGKAT</span>
             <h2 data-design-text-token="headline-cta" class="font-headline text-headline-cta-mobile lg:text-headline-cta text-ink text-balance max-w-2xl">Butuh bantuan memilih perangkat untuk kedai Anda?</h2>
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-text-on-cream max-w-prose text-pretty">Diskusikan denah meja kasir dan stasiun dapur Anda bersama tim kami untuk mendapatkan rekomendasi perangkat yang pas.</p>
