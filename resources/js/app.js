@@ -86,7 +86,7 @@ if (hardwareGrid) {
             price: Number(productCard.dataset.price),
             image: productImage,
         });
-        addButton.querySelector('[data-design-text-token="button"]').textContent = 'Ditambahkan';
+        addButton.querySelector('[data-design-text-token="button"]').textContent = window.athenaTranslations.added;
         addButton.disabled = true;
         addButton.setAttribute('aria-pressed', 'true');
     });
@@ -122,18 +122,18 @@ if (billingToggle) {
         });
 
         planIntervals.forEach((interval) => {
-            interval.textContent = isYearly ? '/ bulan*' : '/ bulan';
+            interval.textContent = isYearly ? window.athenaTranslations.yearlyInterval : window.athenaTranslations.monthlyInterval;
         });
 
         planNotes.forEach((note) => {
             if (isYearly) {
                 const total = Number(note.closest('article').querySelector(`[data-plan-price="${note.dataset.planNote}"]`).dataset.yearlyTotal);
 
-                note.textContent = `Ditagih Rp${formatPrice.format(total)} per tahun · Hemat 20%`;
+                note.textContent = window.athenaTranslations.yearlyBillingNote.replace(':total', formatPrice.format(total));
                 return;
             }
 
-            note.textContent = 'Ditagih setiap bulan';
+            note.textContent = window.athenaTranslations.billedMonthly;
         });
     };
 
@@ -154,17 +154,17 @@ if (demoForm) {
         const formData = new FormData(demoForm);
         const businessType = document.querySelector('#business-type').selectedOptions[0].textContent;
         const outletCount = document.querySelector('#outlet-count').selectedOptions[0].textContent;
-        const additionalInfo = formData.get('additionalInfo') || 'Tidak ada';
+        const additionalInfo = formData.get('additionalInfo') || window.athenaTranslations.noAdditionalInfo;
         const message = [
-            'Halo AthenaKitchen, saya ingin menjadwalkan demo.',
+            window.athenaTranslations.demoWhatsappGreeting,
             '',
-            `Nama: ${formData.get('fullName')}`,
-            `Email: ${formData.get('workEmail')}`,
-            `WhatsApp: ${formData.get('whatsappNumber')}`,
-            `Nama bisnis: ${formData.get('businessName')}`,
-            `Jenis bisnis: ${businessType}`,
-            `Jumlah outlet: ${outletCount}`,
-            `Informasi tambahan: ${additionalInfo}`,
+            `${window.athenaTranslations.formName}: ${formData.get('fullName')}`,
+            `${window.athenaTranslations.formEmail}: ${formData.get('workEmail')}`,
+            `${window.athenaTranslations.formWhatsapp}: ${formData.get('whatsappNumber')}`,
+            `${window.athenaTranslations.formBusinessName}: ${formData.get('businessName')}`,
+            `${window.athenaTranslations.formBusinessType}: ${businessType}`,
+            `${window.athenaTranslations.formOutletCount}: ${outletCount}`,
+            `${window.athenaTranslations.formAdditionalInfo}: ${additionalInfo}`,
         ].join('\n');
         const whatsappUrl = `https://wa.me/6283176959545?text=${encodeURIComponent(message)}`;
 

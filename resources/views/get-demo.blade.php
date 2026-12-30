@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="{{ app()->getLocale() }}" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Jadwalkan Demo · AthenaKitchen</title>
+    <title>{{ __('messages.demo_title') }}</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,19 +29,19 @@
 
         <div class="relative max-w-[1008px] mx-auto px-lg flex flex-col items-start gap-md">
           <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">
-            <span data-design-text-token="eyebrow">JADWALKAN DEMO</span>
+            <span data-design-text-token="eyebrow">{{ __('messages.nav_demo') }}</span>
           </span>
 
           <h1 data-design-text-token="display" class="font-display text-display-mobile lg:text-display text-ink text-balance max-w-3xl">
-            Lihat <span class="text-primary">Athena Kitchen POS</span> Berjalan Langsung.
+            {{ __('messages.demo_headline_before') }} <span class="text-primary">Athena Kitchen POS</span> {{ __('messages.demo_headline_after') }}
           </h1>
 
           <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty max-w-prose">
-            Temukan bagaimana Athena Kitchen POS menyederhanakan pesanan, menghubungkan dapur Anda, dan membantu Anda mengelola restoran dengan percaya diri.
+            {{ __('messages.demo_intro') }}
           </p>
 
           <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty max-w-prose">
-            Ceritakan sedikit tentang bisnis Anda, dan tim kami akan membantu memperlihatkan bagaimana Athena Kitchen POS dapat mendukung operasional sehari-hari.
+            {{ __('messages.demo_description') }}
           </p>
         </div>
       </section>
@@ -54,76 +54,76 @@
           <div class="lg:col-span-7">
             <div class="rounded-xl border border-border-soft bg-bg-paper p-xl flex flex-col gap-lg shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-col gap-xs">
-                <h2 data-design-text-token="title" class="font-title text-title text-ink">Mari Kenali Bisnis Anda.</h2>
-                <p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Ceritakan sedikit tentang restoran Anda agar kami dapat menyesuaikan sesi demo dengan kebutuhan operasional Anda.</p>
+                <h2 data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.demo_form_title') }}</h2>
+                <p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">{{ __('messages.demo_form_intro') }}</p>
               </div>
 
               <form id="demo-form" class="flex flex-col gap-md">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
                   <div class="flex flex-col gap-2xs">
-                    <label for="full-name" data-design-text-token="body-small" class="font-body text-body-small text-ink">Nama Lengkap <span class="text-primary">*</span></label>
-                    <input id="full-name" name="fullName" type="text" autocomplete="name" required placeholder="Nama lengkap Anda" class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink placeholder:text-text-muted focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <label for="full-name" data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.full_name') }} <span class="text-primary">*</span></label>
+                    <input id="full-name" name="fullName" type="text" autocomplete="name" required placeholder="{{ __('messages.full_name_placeholder') }}" class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink placeholder:text-text-muted focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
                   </div>
 
                   <div class="flex flex-col gap-2xs">
-                    <label for="work-email" data-design-text-token="body-small" class="font-body text-body-small text-ink">Email Kantor <span class="text-primary">*</span></label>
+                    <label for="work-email" data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.work_email') }} <span class="text-primary">*</span></label>
                     <input id="work-email" name="workEmail" type="email" autocomplete="email" required placeholder="anda@restoran.com" class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink placeholder:text-text-muted focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
                   </div>
 
                   <div class="flex flex-col gap-2xs">
-                    <label for="whatsapp-number" data-design-text-token="body-small" class="font-body text-body-small text-ink">Nomor WhatsApp <span class="text-primary">*</span></label>
+                    <label for="whatsapp-number" data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.whatsapp_number') }} <span class="text-primary">*</span></label>
                     <input id="whatsapp-number" name="whatsappNumber" type="tel" autocomplete="tel" required placeholder="+62 8xx xxxx xxxx" class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink placeholder:text-text-muted focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary tabular-nums">
                   </div>
 
                   <div class="flex flex-col gap-2xs">
-                    <label for="business-name" data-design-text-token="body-small" class="font-body text-body-small text-ink">Nama Bisnis <span class="text-primary">*</span></label>
-                    <input id="business-name" name="businessName" type="text" autocomplete="organization" required placeholder="Nama restoran atau kafe Anda" class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink placeholder:text-text-muted focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <label for="business-name" data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.business_name') }} <span class="text-primary">*</span></label>
+                    <input id="business-name" name="businessName" type="text" autocomplete="organization" required placeholder="{{ __('messages.demo_business_name_placeholder') }}" class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink placeholder:text-text-muted focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
                   </div>
 
                   <div class="flex flex-col gap-2xs">
-                    <label for="business-type" data-design-text-token="body-small" class="font-body text-body-small text-ink">Jenis Bisnis <span class="text-primary">*</span></label>
+                    <label for="business-type" data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.business_type') }} <span class="text-primary">*</span></label>
                     <select id="business-type" name="businessType" required class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-                      <option value="" disabled selected>Pilih jenis bisnis</option>
-                      <option value="restoran">Restoran</option>
-                      <option value="kafe">Kafe & Kedai Kopi</option>
-                      <option value="cepat-saji">Makanan Cepat Saji</option>
-                      <option value="bakery">Toko Roti & Kue (Bakery)</option>
+                      <option value="" disabled selected>{{ __('messages.choose_business_type') }}</option>
+                      <option value="restoran">{{ __('messages.restaurant') }}</option>
+                      <option value="kafe">{{ __('messages.cafe') }}</option>
+                      <option value="cepat-saji">{{ __('messages.quick_service') }}</option>
+                      <option value="bakery">{{ __('messages.bakery') }}</option>
                       <option value="food-court">Food Court</option>
-                      <option value="lainnya">Lainnya</option>
+                      <option value="lainnya">{{ __('messages.other') }}</option>
                     </select>
                   </div>
 
                   <div class="flex flex-col gap-2xs">
-                    <label for="outlet-count" data-design-text-token="body-small" class="font-body text-body-small text-ink">Jumlah Outlet <span class="text-primary">*</span></label>
+                    <label for="outlet-count" data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.outlet_count') }} <span class="text-primary">*</span></label>
                     <select id="outlet-count" name="outletCount" required class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-                      <option value="" disabled selected>Pilih jumlah outlet</option>
+                      <option value="" disabled selected>{{ __('messages.choose_outlet_count') }}</option>
                       <option value="1">1 Outlet</option>
                       <option value="2-3">2–3 Outlet</option>
                       <option value="4-10">4–10 Outlet</option>
-                      <option value="10+">Lebih dari 10 Outlet</option>
+                      <option value="10+">{{ __('messages.more_than_ten_outlets') }}</option>
                     </select>
                   </div>
                 </div>
 
                 <div class="flex flex-col gap-2xs">
-                  <label for="additional-info" data-design-text-token="body-small" class="font-body text-body-small text-ink">Informasi Tambahan <span class="text-text-muted">(opsional)</span></label>
-                  <textarea id="additional-info" name="additionalInfo" rows="3" placeholder="Ada hal yang perlu kami ketahui? Misalnya alur dapur atau waktu demo yang nyaman..." class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink placeholder:text-text-muted focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"></textarea>
+                  <label for="additional-info" data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.additional_information') }} <span class="text-text-muted">({{ __('messages.optional') }})</span></label>
+                  <textarea id="additional-info" name="additionalInfo" rows="3" placeholder="{{ __('messages.demo_notes_placeholder') }}" class="w-full rounded-md border border-border-soft bg-bg px-md py-sm font-body text-body text-ink placeholder:text-text-muted focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"></textarea>
                 </div>
 
                 <div class="pt-xs flex flex-col gap-sm">
                   <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-xs h-2xl px-lg rounded-full bg-primary text-bg font-button text-button hover:bg-primary-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-150">
-                    <span data-design-text-token="button">Jadwalkan Demo →</span>
+                    <span data-design-text-token="button">{{ __('messages.demo_submit') }} →</span>
                   </button>
-                  <p data-design-text-token="caption" class="font-caption text-caption text-text-muted text-center">Informasi Anda hanya digunakan untuk menghubungi Anda terkait permintaan demo ini. Tanpa spam.</p>
+                  <p data-design-text-token="caption" class="font-caption text-caption text-text-muted text-center">{{ __('messages.demo_privacy_note') }}</p>
                 </div>
 
                 <!-- WhatsApp handoff confirmation -->
                 <div id="demo-success" hidden role="status" aria-live="polite" class="rounded-lg border border-primary bg-primary-tint p-md flex items-start gap-sm">
                   <svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg>
                   <div class="flex flex-col gap-2xs">
-                    <span data-design-text-token="body" class="font-body text-body text-ink">Pesan WhatsApp sudah disiapkan.</span>
-                    <span data-design-text-token="caption" class="font-caption text-caption text-ink-soft">Kirim pesan di WhatsApp untuk menyelesaikan permintaan demo Anda.</span>
-                    <a id="demo-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="mt-2xs inline-flex w-fit items-center gap-xs font-button text-button text-primary underline underline-offset-4">Buka WhatsApp</a>
+                    <span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.demo_whatsapp_ready') }}</span>
+                    <span data-design-text-token="caption" class="font-caption text-caption text-ink-soft">{{ __('messages.demo_whatsapp_instruction') }}</span>
+                    <a id="demo-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="mt-2xs inline-flex w-fit items-center gap-xs font-button text-button text-primary underline underline-offset-4">{{ __('messages.open_whatsapp') }}</a>
                   </div>
                 </div>
               </form>
@@ -134,36 +134,36 @@
           <div class="lg:col-span-5 flex flex-col gap-xl">
             <div class="flex flex-col gap-md">
               <div class="flex flex-col items-start gap-xs">
-                <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">YANG AKAN ANDA DAPATKAN</span>
-                <h2 data-design-text-token="title-pill" class="font-headline text-title-pill text-ink text-balance">Gambaran Lebih Dekat Cara Kerjanya.</h2>
-                <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Lihat bagaimana Athena Kitchen POS dapat menyatu dengan operasional harian restoran Anda.</p>
+                <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">{{ __('messages.demo_get_eyebrow') }}</span>
+                <h2 data-design-text-token="title-pill" class="font-headline text-title-pill text-ink text-balance">{{ __('messages.demo_get_heading') }}</h2>
+                <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">{{ __('messages.demo_get_intro') }}</p>
               </div>
 
               <div class="flex flex-col gap-sm pt-xs">
                 <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                   <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums shrink-0">01</span>
-                  <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">Tur Produk Langsung</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Jelajahi tampilan POS, proses pesanan, dan pengelolaan operasional melalui demonstrasi sistem.</p></div>
+                  <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.demo_get_1_title') }}</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">{{ __('messages.demo_get_1_desc') }}</p></div>
                 </div>
                 <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                   <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums shrink-0">02</span>
-                  <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">Demonstrasi Alur Kerja Dapur</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Lihat bagaimana pesanan diterima, diproses di dapur, dan diperbarui statusnya.</p></div>
+                  <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.demo_get_2_title') }}</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">{{ __('messages.demo_get_2_desc') }}</p></div>
                 </div>
                 <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                   <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums shrink-0">03</span>
-                  <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">Diskusi Kebutuhan Bisnis</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Diskusikan kebutuhan bisnis, jumlah outlet, dan tantangan operasional yang sedang dihadapi.</p></div>
+                  <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.demo_get_3_title') }}</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">{{ __('messages.demo_get_3_desc') }}</p></div>
                 </div>
                 <div class="p-md rounded-lg border border-border-soft bg-bg-subtle flex items-start gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
                   <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums shrink-0">04</span>
-                  <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">Rekomendasi Paket yang Tepat</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">Dapatkan rekomendasi solusi dan paket yang sesuai dengan kebutuhan bisnis.</p></div>
+                  <div class="flex flex-col gap-2xs"><h3 data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.demo_get_4_title') }}</h3><p data-design-text-token="body-small" class="font-body text-body-small text-text-muted text-pretty">{{ __('messages.demo_get_4_desc') }}</p></div>
                 </div>
               </div>
             </div>
 
             <div class="rounded-xl border border-border-soft bg-bg-cream p-lg flex flex-col gap-md shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
               <div class="flex flex-col items-start gap-xs">
-                <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-on-cream">BUTUH BANTUAN?</span>
-                <h2 data-design-text-token="title" class="font-title text-title text-ink">Lebih Suka Berbicara Langsung?</h2>
-                <p data-design-text-token="body-small" class="font-body text-body-small text-text-on-cream text-pretty">Punya pertanyaan sebelum menjadwalkan demo? Kami siap membantu.</p>
+                <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-on-cream">{{ __('messages.demo_contact_eyebrow') }}</span>
+                <h2 data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.demo_contact_heading') }}</h2>
+                <p data-design-text-token="body-small" class="font-body text-body-small text-text-on-cream text-pretty">{{ __('messages.demo_contact_intro') }}</p>
               </div>
 
               <div class="flex flex-col gap-sm pt-xs border-t border-dashed border-border-dashed">
@@ -172,7 +172,7 @@
                     <span class="w-xl h-xl rounded-full bg-primary-tint text-primary inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-message-circle text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-message-circle"/></svg></span>
                     <div class="flex flex-col min-w-0"><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">WhatsApp</span><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">+62 831-7695-9545</span></div>
                   </div>
-                  <span data-design-text-token="button" class="font-button text-button text-primary shrink-0">Chat tim kami →</span>
+                  <span data-design-text-token="button" class="font-button text-button text-primary shrink-0">{{ __('messages.demo_contact_wa_cta') }}</span>
                 </a>
 
                 <a href="mailto:codebasedigitalsolutions@gmail.com" class="p-sm rounded-lg border border-border-soft bg-bg-paper hover:bg-primary-tint transition-colors duration-150 flex items-center justify-between gap-sm">
@@ -180,7 +180,7 @@
                     <span class="w-xl h-xl rounded-full bg-primary-tint text-primary inline-flex items-center justify-center shrink-0"><svg class="lucide lucide-mail text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-mail"/></svg></span>
                     <div class="flex flex-col min-w-0"><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Email</span><span data-design-text-token="data" class="font-data text-data text-ink truncate">codebasedigitalsolutions@gmail.com</span></div>
                   </div>
-                  <span data-design-text-token="button" class="font-button text-button text-primary shrink-0">Kirim email →</span>
+                  <span data-design-text-token="button" class="font-button text-button text-primary shrink-0">{{ __('messages.demo_contact_email_cta') }}</span>
                 </a>
               </div>
             </div>

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="{{ app()->getLocale() }}" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Fitur AthenaKitchen</title>
+    <title>{{ __('messages.features_title') }}</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,57 +60,57 @@
 
         <div class="relative max-w-[1008px] mx-auto px-lg flex flex-col items-center text-center gap-lg">
           <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">
-            <span data-design-text-token="eyebrow">FITUR LENGKAP</span>
+            <span data-design-text-token="eyebrow">{{ __('messages.features_eyebrow') }}</span>
           </span>
 
           <h1 data-design-text-token="display" class="font-display text-display-mobile lg:text-display text-ink text-balance max-w-4xl">
-            Semua yang Anda Butuhkan untuk <span class="text-primary">Menjalankan Restoran</span>.
+            {{ __('messages.features_headline_before') }} <span class="text-primary">{{ __('messages.features_headline_highlight') }}</span>.
           </h1>
 
           <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty max-w-prose">
-            Mulai dari mencatat pesanan hingga mengelola dapur dan memantau penjualan, semuanya bekerja bersama dalam satu platform yang sederhana.
+            {{ __('messages.features_intro') }}
           </p>
 
           <div class="flex flex-wrap items-center justify-center gap-md pt-xs">
             <a href="#cta-fitur" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-xs h-2xl px-lg rounded-full bg-primary text-bg font-button text-button hover:bg-primary-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-150">
-              <span data-design-text-token="button">Mulai Sekarang</span>
+              <span data-design-text-token="button">{{ __('messages.features_cta_primary') }}</span>
             </a>
 
             <a href="#fitur-pos" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-xs h-2xl px-lg rounded-full bg-transparent text-ink border border-ink font-button text-button hover:bg-primary-tint focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-150">
-              <span data-design-text-token="button">Lihat Cara Kerja</span>
+              <span data-design-text-token="button">{{ __('messages.features_cta_secondary') }}</span>
             </a>
           </div>
 
           <!-- Navigasi Kategori Fitur -->
-          <nav aria-label="Navigasi kategori fitur" class="w-full pt-xl">
+          <nav aria-label="{{ __('messages.features_nav_aria') }}" class="w-full pt-xl">
             <div class="flex flex-wrap items-center justify-center gap-xs">
               <a href="#fitur-pos" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-border-soft bg-bg text-ink font-button text-button hover:bg-primary-tint hover:text-primary transition-colors duration-150">
                 <svg class="lucide lucide-receipt-text text-body text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg>
-                <span data-design-text-token="button">Point of Sale</span>
+                <span data-design-text-token="button">{{ __('messages.features_nav_pos') }}</span>
               </a>
               <a href="#fitur-kds" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-border-soft bg-bg text-ink-soft font-button text-button hover:border-ink hover:bg-primary-tint hover:text-primary transition-colors duration-150">
                 <svg class="lucide lucide-chef-hat text-body text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chef-hat"/></svg>
-                <span data-design-text-token="button">Layar Dapur</span>
+                <span data-design-text-token="button">{{ __('messages.features_nav_kds') }}</span>
               </a>
               <a href="#fitur-menu" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-border-soft bg-bg text-ink-soft font-button text-button hover:border-ink hover:bg-primary-tint hover:text-primary transition-colors duration-150">
                 <svg class="lucide lucide-utensils text-body text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-utensils"/></svg>
-                <span data-design-text-token="button">Manajemen Menu</span>
+                <span data-design-text-token="button">{{ __('messages.features_nav_menu') }}</span>
               </a>
               <a href="#fitur-pesanan" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-border-soft bg-bg text-ink-soft font-button text-button hover:border-ink hover:bg-primary-tint hover:text-primary transition-colors duration-150">
                 <svg class="lucide lucide-receipt-text text-body text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg>
-                <span data-design-text-token="button">Manajemen Pesanan</span>
+                <span data-design-text-token="button">{{ __('messages.features_nav_orders') }}</span>
               </a>
               <a href="#fitur-pembayaran" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-border-soft bg-bg text-ink-soft font-button text-button hover:border-ink hover:bg-primary-tint hover:text-primary transition-colors duration-150">
                 <svg class="lucide lucide-wallet-cards text-body text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-wallet-cards"/></svg>
-                <span data-design-text-token="button">Pembayaran</span>
+                <span data-design-text-token="button">{{ __('messages.features_nav_payments') }}</span>
               </a>
               <a href="#fitur-laporan" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-border-soft bg-bg text-ink-soft font-button text-button hover:border-ink hover:bg-primary-tint hover:text-primary transition-colors duration-150">
                 <svg class="lucide lucide-chart-no-axes-column-increasing text-body text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chart"/></svg>
-                <span data-design-text-token="button">Laporan &amp; Analitik</span>
+                <span data-design-text-token="button">{{ __('messages.features_nav_reports') }}</span>
               </a>
               <a href="#fitur-tim" class="inline-flex items-center gap-xs px-md py-xs rounded-full border border-border-soft bg-bg text-ink-soft font-button text-button hover:border-ink hover:bg-primary-tint hover:text-primary transition-colors duration-150">
                 <svg class="lucide lucide-users-round text-body text-primary" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-users-round"/></svg>
-                <span data-design-text-token="button">Manajemen Tim</span>
+                <span data-design-text-token="button">{{ __('messages.features_nav_team') }}</span>
               </a>
             </div>
           </nav>
@@ -122,33 +122,33 @@
         <div class="max-w-[1008px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
           <!-- Copy Column -->
           <div class="lg:col-span-5 flex flex-col items-start gap-md">
-            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">POINT OF SALE</span>
+            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">{{ __('messages.feat_pos_eyebrow') }}</span>
             <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">
-              Setiap Pesanan, Jadi Lebih Sederhana.
+              {{ __('messages.feat_pos_heading') }}
             </h2>
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">
-              Catat pesanan lebih cepat dan jaga kelancaran proses pembayaran di meja kasir.
+              {{ __('messages.feat_pos_lead') }}
             </p>
             <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">
-              Kelola transaksi melalui antarmuka kasir yang sederhana dan mudah digunakan.
+              {{ __('messages.feat_pos_desc') }}
             </p>
 
             <ul class="w-full pt-xs flex flex-col gap-sm">
               <li class="flex items-start gap-sm">
                 <svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg>
-                <span data-design-text-token="body" class="font-body text-body text-ink">Pilih menu berdasarkan kategori.</span>
+                <span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pos_bullet_1') }}</span>
               </li>
               <li class="flex items-start gap-sm">
                 <svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg>
-                <span data-design-text-token="body" class="font-body text-body text-ink">Tambahkan beberapa produk ke pesanan.</span>
+                <span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pos_bullet_2') }}</span>
               </li>
               <li class="flex items-start gap-sm">
                 <svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg>
-                <span data-design-text-token="body" class="font-body text-body text-ink">Atur jumlah dan catatan pesanan.</span>
+                <span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pos_bullet_3') }}</span>
               </li>
               <li class="flex items-start gap-sm">
                 <svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg>
-                <span data-design-text-token="body" class="font-body text-body text-ink">Hitung total transaksi secara otomatis.</span>
+                <span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pos_bullet_4') }}</span>
               </li>
             </ul>
           </div>
@@ -160,41 +160,41 @@
               <div class="flex items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-receipt-text text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg>
-                  <span data-design-text-token="title" class="font-title text-title text-ink">Kasir Meja Depan</span>
+                  <span data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.feat_pos_mock_title') }}</span>
                 </div>
-                <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">SHIFT PAGI · KASIR 01</span>
+                <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">{{ __('messages.feat_pos_mock_shift') }}</span>
               </div>
 
               <div class="grid grid-cols-1 md:grid-cols-12 gap-md items-start">
                 <!-- Menu Grid -->
                 <div class="md:col-span-7 flex flex-col gap-sm">
-                  <div class="flex flex-wrap gap-2xs" role="tablist" aria-label="Kategori menu kasir">
-                    <button type="button" data-pos-cat="all" class="pos-cat-btn px-sm py-2xs rounded-full bg-ink text-bg font-caption text-caption">Semua</button>
-                    <button type="button" data-pos-cat="kopi" class="pos-cat-btn px-sm py-2xs rounded-full bg-bg border border-border-soft text-ink-soft font-caption text-caption hover:border-ink">Kopi</button>
-                    <button type="button" data-pos-cat="makanan" class="pos-cat-btn px-sm py-2xs rounded-full bg-bg border border-border-soft text-ink-soft font-caption text-caption hover:border-ink">Makanan</button>
+                  <div class="flex flex-wrap gap-2xs" role="tablist" aria-label="{{ __('messages.feat_pos_mock_cat_aria') }}">
+                    <button type="button" data-pos-cat="all" class="pos-cat-btn px-sm py-2xs rounded-full bg-ink text-bg font-caption text-caption">{{ __('messages.feat_pos_mock_cat_all') }}</button>
+                    <button type="button" data-pos-cat="kopi" class="pos-cat-btn px-sm py-2xs rounded-full bg-bg border border-border-soft text-ink-soft font-caption text-caption hover:border-ink">{{ __('messages.feat_pos_mock_cat_coffee') }}</button>
+                    <button type="button" data-pos-cat="makanan" class="pos-cat-btn px-sm py-2xs rounded-full bg-bg border border-border-soft text-ink-soft font-caption text-caption hover:border-ink">{{ __('messages.feat_pos_mock_cat_food') }}</button>
                   </div>
 
                   <div class="grid grid-cols-2 gap-sm">
                     <button type="button" data-pos-add="Kopi Susu Aren" data-pos-price="28000" data-cat="kopi" class="pos-menu-item text-left p-sm rounded-lg border border-border-soft bg-bg hover:border-ink hover:bg-primary-tint transition-colors duration-150 flex flex-col gap-2xs">
-                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Kopi</span>
+                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_cat_coffee') }}</span>
                       <span data-design-text-token="body" class="font-body text-body text-ink">Kopi Susu Aren</span>
                       <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums pt-2xs">Rp28.000</span>
                     </button>
 
                     <button type="button" data-pos-add="Matcha Latte" data-pos-price="34000" data-cat="kopi" class="pos-menu-item text-left p-sm rounded-lg border border-border-soft bg-bg hover:border-ink hover:bg-primary-tint transition-colors duration-150 flex flex-col gap-2xs">
-                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Non-Kopi</span>
+                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_cat_non_coffee') }}</span>
                       <span data-design-text-token="body" class="font-body text-body text-ink">Matcha Latte</span>
                       <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums pt-2xs">Rp34.000</span>
                     </button>
 
                     <button type="button" data-pos-add="Nasi Goreng Kampung" data-pos-price="45000" data-cat="makanan" class="pos-menu-item text-left p-sm rounded-lg border border-border-soft bg-bg hover:border-ink hover:bg-primary-tint transition-colors duration-150 flex flex-col gap-2xs">
-                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Makanan</span>
+                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_cat_food') }}</span>
                       <span data-design-text-token="body" class="font-body text-body text-ink">Nasi Goreng Kampung</span>
                       <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums pt-2xs">Rp45.000</span>
                     </button>
 
                     <button type="button" data-pos-add="Croissant Mentega" data-pos-price="26000" data-cat="makanan" class="pos-menu-item text-left p-sm rounded-lg border border-border-soft bg-bg hover:border-ink hover:bg-primary-tint transition-colors duration-150 flex flex-col gap-2xs">
-                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Roti &amp; Kue</span>
+                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_cat_bakery') }}</span>
                       <span data-design-text-token="body" class="font-body text-body text-ink">Croissant Mentega</span>
                       <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums pt-2xs">Rp26.000</span>
                     </button>
@@ -204,7 +204,7 @@
                 <!-- Receipt / Order Cart -->
                 <div class="md:col-span-5 rounded-lg border border-border-soft bg-bg-paper p-md flex flex-col gap-sm">
                   <div class="flex items-center justify-between border-b border-dashed border-border-dashed pb-xs">
-                    <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-ink">KERANJANG · MEJA 04</span>
+                    <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-ink">{{ __('messages.feat_pos_mock_cart_title') }}</span>
                     <span data-design-text-token="data" class="font-data text-data text-text-muted tabular-nums">#AK-2048</span>
                   </div>
 
@@ -212,14 +212,14 @@
                     <div class="flex items-start justify-between gap-xs">
                       <div class="flex flex-col">
                         <span data-design-text-token="body-small" class="font-body text-body-small text-ink">2× Kopi Susu Aren</span>
-                        <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Catatan: Es sedikit</span>
+                        <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_note_1') }}</span>
                       </div>
                       <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp56.000</span>
                     </div>
                     <div class="flex items-start justify-between gap-xs">
                       <div class="flex flex-col">
                         <span data-design-text-token="body-small" class="font-body text-body-small text-ink">1× Nasi Goreng Kampung</span>
-                        <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Catatan: Sedang pedas</span>
+                        <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_note_2') }}</span>
                       </div>
                       <span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp45.000</span>
                     </div>
@@ -227,21 +227,21 @@
 
                   <div class="border-t border-dashed border-border-dashed pt-xs flex flex-col gap-2xs">
                     <div class="flex items-center justify-between">
-                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Subtotal</span>
+                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_subtotal') }}</span>
                       <span id="pos-subtotal" data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp101.000</span>
                     </div>
                     <div class="flex items-center justify-between">
-                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Pajak Restoran (10%)</span>
+                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_tax') }}</span>
                       <span id="pos-tax" data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp10.100</span>
                     </div>
                     <div class="flex flex-wrap items-baseline justify-between gap-xs pt-2xs">
-                      <span data-design-text-token="body" class="font-body text-body text-ink">Total</span>
+                      <span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pos_mock_total') }}</span>
                       <span id="pos-total" data-design-text-token="title" class="font-title text-title text-primary tabular-nums min-w-0">Rp111.100</span>
                     </div>
                   </div>
 
                   <button type="button" id="pos-reset-btn" class="w-full h-2xl px-md rounded-full bg-primary text-bg font-button text-button hover:bg-primary-surface transition-colors duration-150">
-                    <span data-design-text-token="button">Kirim ke Dapur →</span>
+                    <span data-design-text-token="button">{{ __('messages.feat_pos_mock_submit') }}</span>
                   </button>
                 </div>
               </div>
@@ -259,10 +259,10 @@
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-chef-hat text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chef-hat"/></svg>
-                  <span data-design-text-token="title" class="font-title text-title text-ink">Layar Dapur Utama</span>
+                  <span data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.feat_kds_mock_title') }}</span>
                 </div>
                 <div class="flex items-center gap-xs">
-                  <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">3 ANTREAN AKTIF</span>
+                  <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">{{ __('messages.feat_kds_mock_queue') }}</span>
                 </div>
               </div>
 
@@ -272,25 +272,25 @@
                   <div class="h-xs w-full bg-accent-saffron"></div>
                   <div class="p-md flex flex-col gap-sm flex-1">
                     <div class="flex items-center justify-between gap-xs">
-                      <span data-design-text-token="title" class="font-title text-title text-ink">Meja 04</span>
-                      <span data-design-text-token="data" class="font-data text-data text-accent-time tabular-nums">04:18 mnt</span>
+                      <span data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.feat_kds_mock_table_4') }}</span>
+                      <span data-design-text-token="data" class="font-data text-data text-accent-time tabular-nums">{{ __('messages.feat_kds_mock_time_4') }}</span>
                     </div>
                     <div class="flex items-center justify-between">
-                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Order #AK-2048 · Makan di Tempat</span>
+                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_kds_mock_meta_dine_in') }}</span>
                     </div>
                     <ul class="border-t border-dashed border-border-dashed pt-xs flex flex-col gap-xs">
                       <li class="flex flex-col">
                         <span data-design-text-token="body-small" class="font-body text-body-small text-ink">1× Nasi Goreng Kampung</span>
-                        <span data-design-text-token="caption" class="font-caption text-caption text-accent-time">Sedang pedas, tanpa acar</span>
+                        <span data-design-text-token="caption" class="font-caption text-caption text-accent-time">{{ __('messages.feat_kds_mock_note_4_1') }}</span>
                       </li>
                       <li class="flex flex-col">
                         <span data-design-text-token="body-small" class="font-body text-body-small text-ink">2× Ayam Bakar Madu</span>
-                        <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Sambal terpisah</span>
+                        <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_kds_mock_note_4_2') }}</span>
                       </li>
                     </ul>
                     <div class="mt-auto pt-sm">
                       <button type="button" data-kds-toggle class="w-full h-2xl px-md rounded-full bg-primary text-bg font-button text-button hover:bg-primary-surface transition-colors duration-150">
-                        <span data-design-text-token="button">Tandai Siap Saji</span>
+                        <span data-design-text-token="button">{{ __('messages.feat_kds_mock_btn_ready') }}</span>
                       </button>
                     </div>
                   </div>
@@ -301,16 +301,16 @@
                   <div class="h-xs w-full bg-primary"></div>
                   <div class="p-md flex flex-col gap-sm flex-1">
                     <div class="flex items-center justify-between gap-xs">
-                      <span data-design-text-token="title" class="font-title text-title text-ink">Bawa Pulang</span>
-                      <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">01:45 mnt</span>
+                      <span data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.feat_kds_mock_takeaway') }}</span>
+                      <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">{{ __('messages.feat_kds_mock_time_takeaway') }}</span>
                     </div>
                     <div class="flex items-center justify-between">
-                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Order #AK-2049 · Bungkus Rapi</span>
+                      <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_kds_mock_meta_takeaway') }}</span>
                     </div>
                     <ul class="border-t border-dashed border-border-dashed pt-xs flex flex-col gap-xs">
                       <li class="flex flex-col">
                         <span data-design-text-token="body-small" class="font-body text-body-small text-ink">2× Mie Tektek Jawa</span>
-                        <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Telur dadar terpisah</span>
+                        <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_kds_mock_note_takeaway') }}</span>
                       </li>
                       <li class="flex flex-col">
                         <span data-design-text-token="body-small" class="font-body text-body-small text-ink">1× Tahu Lada Garam</span>
@@ -318,7 +318,7 @@
                     </ul>
                     <div class="mt-auto pt-sm">
                       <button type="button" data-kds-toggle class="w-full h-2xl px-md rounded-full border border-ink bg-transparent text-ink font-button text-button hover:bg-primary-tint transition-colors duration-150">
-                        <span data-design-text-token="button">Sedang Disiapkan</span>
+                        <span data-design-text-token="button">{{ __('messages.feat_kds_mock_btn_preparing') }}</span>
                       </button>
                     </div>
                   </div>
@@ -329,22 +329,22 @@
 
           <!-- Copy Column -->
           <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col items-start gap-md">
-            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">KITCHEN DISPLAY SYSTEM</span>
+            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">{{ __('messages.feat_kds_eyebrow') }}</span>
             <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">
-              Jaga Dapur Anda Tetap Selaras.
+              {{ __('messages.feat_kds_heading') }}
             </h2>
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">
-              Pesanan mengalir langsung dari meja kasir ke layar dapur Anda.
+              {{ __('messages.feat_kds_lead') }}
             </p>
             <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">
-              Hubungkan kasir dan dapur dalam satu alur kerja sehingga setiap pesanan dapat diproses secara terorganisir.
+              {{ __('messages.feat_kds_desc') }}
             </p>
 
             <ul class="w-full pt-xs flex flex-col gap-sm">
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Pesanan masuk langsung ke dapur.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Detail pesanan ditampilkan secara jelas.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Pantau status persiapan makanan.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Perbarui status pesanan.</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_kds_bullet_1') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_kds_bullet_2') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_kds_bullet_3') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_kds_bullet_4') }}</span></li>
             </ul>
           </div>
         </div>
@@ -355,22 +355,22 @@
         <div class="max-w-[1008px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
           <!-- Copy Column -->
           <div class="lg:col-span-5 flex flex-col items-start gap-md">
-            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">MANAJEMEN MENU</span>
+            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">{{ __('messages.feat_menu_eyebrow') }}</span>
             <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">
-              Menu Anda, Kendali Penuh di Tangan Anda.
+              {{ __('messages.feat_menu_heading') }}
             </h2>
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">
-              Atur produk, perbarui harga, dan kelola menu restoran dengan mudah.
+              {{ __('messages.feat_menu_lead') }}
             </p>
             <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">
-              Atur seluruh menu bisnis melalui sistem yang terpusat.
+              {{ __('messages.feat_menu_desc') }}
             </p>
 
             <ul class="w-full pt-xs flex flex-col gap-sm">
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Tambah dan edit produk.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Kelola kategori menu.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Tentukan harga produk.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Atur ketersediaan menu.</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_menu_bullet_1') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_menu_bullet_2') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_menu_bullet_3') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_menu_bullet_4') }}</span></li>
             </ul>
           </div>
 
@@ -380,11 +380,11 @@
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-utensils text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-utensils"/></svg>
-                  <span data-design-text-token="title" class="font-title text-title text-ink">Daftar Menu Terpusat</span>
+                  <span data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.feat_menu_mock_title') }}</span>
                 </div>
                 <span data-design-text-token="button" class="inline-flex items-center gap-2xs px-md py-2xs rounded-full bg-primary-tint text-primary font-button text-button">
                   <svg class="lucide lucide-plus text-body" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-plus"/></svg>
-                  <span>Tambah Menu</span>
+                  <span>{{ __('messages.feat_menu_mock_add') }}</span>
                 </span>
               </div>
 
@@ -393,36 +393,36 @@
                 <table class="w-full text-left border-collapse">
                   <thead>
                     <tr class="border-b border-border-soft bg-bg-paper">
-                      <th scope="col" class="py-sm px-md font-eyebrow text-eyebrow uppercase text-text-muted">Produk</th>
-                      <th scope="col" class="py-sm px-md font-eyebrow text-eyebrow uppercase text-text-muted">Kategori</th>
-                      <th scope="col" class="py-sm px-md font-eyebrow text-eyebrow uppercase text-text-muted text-right">Harga</th>
-                      <th scope="col" class="py-sm px-md font-eyebrow text-eyebrow uppercase text-text-muted text-right">Ketersediaan</th>
+                      <th scope="col" class="py-sm px-md font-eyebrow text-eyebrow uppercase text-text-muted">{{ __('messages.feat_menu_col_product') }}</th>
+                      <th scope="col" class="py-sm px-md font-eyebrow text-eyebrow uppercase text-text-muted">{{ __('messages.feat_menu_col_category') }}</th>
+                      <th scope="col" class="py-sm px-md font-eyebrow text-eyebrow uppercase text-text-muted text-right">{{ __('messages.feat_menu_col_price') }}</th>
+                      <th scope="col" class="py-sm px-md font-eyebrow text-eyebrow uppercase text-text-muted text-right">{{ __('messages.feat_menu_col_availability') }}</th>
                     </tr>
                   </thead>
                   <tbody class="divide-y divide-border-soft">
                     <tr>
                       <td class="py-sm px-md font-body text-body-small text-ink">Kopi Susu Gula Aren</td>
-                      <td class="py-sm px-md font-caption text-caption text-text-muted">Minuman Kopi</td>
+                      <td class="py-sm px-md font-caption text-caption text-text-muted">{{ __('messages.feat_menu_cat_coffee_drinks') }}</td>
                       <td class="py-sm px-md font-data text-data text-ink text-right tabular-nums">Rp28.000</td>
-                      <td class="py-sm px-md text-right"><span data-design-text-token="data" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">Tersedia</span></td>
+                      <td class="py-sm px-md text-right"><span data-design-text-token="data" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">{{ __('messages.feat_menu_status_available') }}</span></td>
                     </tr>
                     <tr>
                       <td class="py-sm px-md font-body text-body-small text-ink">Nasi Goreng Kampung</td>
-                      <td class="py-sm px-md font-caption text-caption text-text-muted">Makanan Utama</td>
+                      <td class="py-sm px-md font-caption text-caption text-text-muted">{{ __('messages.feat_menu_cat_main') }}</td>
                       <td class="py-sm px-md font-data text-data text-ink text-right tabular-nums">Rp45.000</td>
-                      <td class="py-sm px-md text-right"><span data-design-text-token="data" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">Tersedia</span></td>
+                      <td class="py-sm px-md text-right"><span data-design-text-token="data" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">{{ __('messages.feat_menu_status_available') }}</span></td>
                     </tr>
                     <tr>
                       <td class="py-sm px-md font-body text-body-small text-ink">Croissant Mentega</td>
-                      <td class="py-sm px-md font-caption text-caption text-text-muted">Roti &amp; Kue</td>
+                      <td class="py-sm px-md font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_cat_bakery') }}</td>
                       <td class="py-sm px-md font-data text-data text-ink text-right tabular-nums">Rp26.000</td>
-                      <td class="py-sm px-md text-right"><span data-design-text-token="data" class="inline-flex items-center px-sm py-2xs rounded-full bg-bg-cream text-text-on-cream font-data text-data">Stok Habis</span></td>
+                      <td class="py-sm px-md text-right"><span data-design-text-token="data" class="inline-flex items-center px-sm py-2xs rounded-full bg-bg-cream text-text-on-cream font-data text-data">{{ __('messages.feat_menu_status_out_of_stock') }}</span></td>
                     </tr>
                     <tr>
                       <td class="py-sm px-md font-body text-body-small text-ink">Es Matcha Latte</td>
-                      <td class="py-sm px-md font-caption text-caption text-text-muted">Non-Kopi</td>
+                      <td class="py-sm px-md font-caption text-caption text-text-muted">{{ __('messages.feat_pos_mock_cat_non_coffee') }}</td>
                       <td class="py-sm px-md font-data text-data text-ink text-right tabular-nums">Rp34.000</td>
-                      <td class="py-sm px-md text-right"><span data-design-text-token="data" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">Tersedia</span></td>
+                      <td class="py-sm px-md text-right"><span data-design-text-token="data" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">{{ __('messages.feat_menu_status_available') }}</span></td>
                     </tr>
                   </tbody>
                 </table>
@@ -441,11 +441,11 @@
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-receipt-text text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-receipt-text"/></svg>
-                  <span data-design-text-token="title" class="font-title text-title text-ink">Monitor Pesanan</span>
+                  <span data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.feat_orders_mock_title') }}</span>
                 </div>
                 <div class="flex items-center gap-2xs">
-                  <span class="px-sm py-2xs rounded-full bg-ink text-bg font-caption text-caption">Pesanan Aktif (3)</span>
-                  <span class="px-sm py-2xs rounded-full bg-bg-subtle border border-border-soft text-ink-soft font-caption text-caption">Riwayat</span>
+                  <span class="px-sm py-2xs rounded-full bg-ink text-bg font-caption text-caption">{{ __('messages.feat_orders_tab_active') }}</span>
+                  <span class="px-sm py-2xs rounded-full bg-bg-subtle border border-border-soft text-ink-soft font-caption text-caption">{{ __('messages.feat_orders_tab_history') }}</span>
                 </div>
               </div>
 
@@ -453,28 +453,28 @@
                 <!-- Order Row 1 -->
                 <div class="p-md rounded-lg border border-border-soft bg-bg-paper flex flex-wrap items-center justify-between gap-sm">
                   <div class="flex flex-col gap-2xs">
-                    <div class="flex items-center gap-xs"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">#AK-2048</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Meja 04 · 3 Item</span></div>
+                    <div class="flex items-center gap-xs"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">#AK-2048</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_orders_meta_1') }}</span></div>
                     <span data-design-text-token="body-small" class="font-body text-body-small text-ink">2× Kopi Susu Aren, 1× Nasi Goreng Kampung</span>
                   </div>
-                  <div class="flex items-center gap-sm"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp111.100</span><span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-bg-cream text-accent-time font-data text-data">Disiapkan</span></div>
+                  <div class="flex items-center gap-sm"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp111.100</span><span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-bg-cream text-accent-time font-data text-data">{{ __('messages.feat_orders_status_preparing') }}</span></div>
                 </div>
 
                 <!-- Order Row 2 -->
                 <div class="p-md rounded-lg border border-border-soft bg-bg flex flex-wrap items-center justify-between gap-sm">
                   <div class="flex flex-col gap-2xs">
-                    <div class="flex items-center gap-xs"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">#AK-2047</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Bawa Pulang · 2 Item</span></div>
+                    <div class="flex items-center gap-xs"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">#AK-2047</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_orders_meta_2') }}</span></div>
                     <span data-design-text-token="body-small" class="font-body text-body-small text-ink">2× Mie Tektek Jawa, 1× Tahu Lada Garam</span>
                   </div>
-                  <div class="flex items-center gap-sm"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp94.600</span><span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">Siap Saji</span></div>
+                  <div class="flex items-center gap-sm"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp94.600</span><span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">{{ __('messages.feat_orders_status_ready') }}</span></div>
                 </div>
 
                 <!-- Order Row 3 -->
                 <div class="p-md rounded-lg border border-border-soft bg-bg flex flex-wrap items-center justify-between gap-sm">
                   <div class="flex flex-col gap-2xs">
-                    <div class="flex items-center gap-xs"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">#AK-2046</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Meja 02 · Selesai 14:22</span></div>
+                    <div class="flex items-center gap-xs"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">#AK-2046</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_orders_meta_3') }}</span></div>
                     <span data-design-text-token="body-small" class="font-body text-body-small text-ink">1× Matcha Latte, 1× Croissant Mentega</span>
                   </div>
-                  <div class="flex items-center gap-sm"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp66.000</span><span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-bg-subtle border border-border-soft text-text-muted font-data text-data">Selesai</span></div>
+                  <div class="flex items-center gap-sm"><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">Rp66.000</span><span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-bg-subtle border border-border-soft text-text-muted font-data text-data">{{ __('messages.feat_orders_status_done') }}</span></div>
                 </div>
               </div>
             </div>
@@ -482,16 +482,16 @@
 
           <!-- Copy Column -->
           <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col items-start gap-md">
-            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">MANAJEMEN PESANAN</span>
-            <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">Setiap Pesanan, Selalu Terkendali.</h2>
-            <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">Pantau setiap pesanan sejak pertama kali dicatat hingga selesai disajikan.</p>
-            <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Pantau seluruh pesanan agar operasional restoran berjalan lebih terstruktur.</p>
+            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">{{ __('messages.feat_orders_eyebrow') }}</span>
+            <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">{{ __('messages.feat_orders_heading') }}</h2>
+            <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">{{ __('messages.feat_orders_lead') }}</p>
+            <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">{{ __('messages.feat_orders_desc') }}</p>
 
             <ul class="w-full pt-xs flex flex-col gap-sm">
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Daftar pesanan aktif.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Informasi detail pesanan.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Status pemrosesan pesanan.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Riwayat pesanan.</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_orders_bullet_1') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_orders_bullet_2') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_orders_bullet_3') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_orders_bullet_4') }}</span></li>
             </ul>
           </div>
         </div>
@@ -502,16 +502,16 @@
         <div class="max-w-[1008px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
           <!-- Copy Column -->
           <div class="lg:col-span-5 flex flex-col items-start gap-md">
-            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">PEMBAYARAN</span>
-            <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">Cara Pembayaran yang Lebih Lancar.</h2>
-            <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">Buat setiap transaksi menjadi sederhana, akurat, dan tercatat rapi.</p>
-            <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Permudah proses pembayaran pelanggan dan pencatatan transaksi.</p>
+            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">{{ __('messages.feat_pay_eyebrow') }}</span>
+            <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">{{ __('messages.feat_pay_heading') }}</h2>
+            <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">{{ __('messages.feat_pay_lead') }}</p>
+            <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">{{ __('messages.feat_pay_desc') }}</p>
 
             <ul class="w-full pt-xs flex flex-col gap-sm">
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Perhitungan total otomatis.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Pencatatan metode pembayaran.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Ringkasan transaksi.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Riwayat pembayaran.</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pay_bullet_1') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pay_bullet_2') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pay_bullet_3') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pay_bullet_4') }}</span></li>
             </ul>
           </div>
 
@@ -521,37 +521,37 @@
               <!-- Receipt Summary -->
               <div class="md:col-span-6 rounded-lg border border-border-soft bg-bg-paper p-md flex flex-col gap-sm">
                 <div class="flex items-center justify-between border-b border-dashed border-border-dashed pb-xs">
-                  <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-ink">RINGKASAN TAGIHAN</span>
+                  <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-ink">{{ __('messages.feat_pay_mock_summary') }}</span>
                   <span data-design-text-token="data" class="font-data text-data text-text-muted tabular-nums">#AK-2048</span>
                 </div>
                 <div class="flex flex-col gap-xs py-xs">
-                  <div class="flex justify-between font-body text-body-small text-ink"><span>Subtotal (3 item)</span><span class="font-data text-data tabular-nums">Rp101.000</span></div>
-                  <div class="flex justify-between font-body text-body-small text-text-muted"><span>Pajak Restoran 10%</span><span class="font-data text-data tabular-nums">Rp10.100</span></div>
-                  <div class="flex justify-between font-body text-body-small text-text-muted"><span>Biaya Layanan</span><span class="font-data text-data tabular-nums">Rp0</span></div>
+                  <div class="flex justify-between font-body text-body-small text-ink"><span>{{ __('messages.feat_pay_mock_subtotal_items') }}</span><span class="font-data text-data tabular-nums">Rp101.000</span></div>
+                  <div class="flex justify-between font-body text-body-small text-text-muted"><span>{{ __('messages.feat_pay_mock_tax') }}</span><span class="font-data text-data tabular-nums">Rp10.100</span></div>
+                  <div class="flex justify-between font-body text-body-small text-text-muted"><span>{{ __('messages.feat_pay_mock_service') }}</span><span class="font-data text-data tabular-nums">Rp0</span></div>
                 </div>
                 <div class="border-t border-dashed border-border-dashed pt-sm flex items-baseline justify-between">
-                  <span data-design-text-token="body" class="font-body text-body text-ink">Total Tagihan</span>
+                  <span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_pay_mock_total') }}</span>
                   <span data-design-text-token="title-stat" class="font-title text-title-stat text-primary tabular-nums">Rp111.100</span>
                 </div>
               </div>
 
               <!-- Payment Method Selector -->
               <div class="md:col-span-6 rounded-lg border border-border-soft bg-bg p-md flex flex-col gap-sm">
-                <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-muted">PILIH METODE PEMBAYARAN</span>
+                <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-muted">{{ __('messages.feat_pay_mock_method_title') }}</span>
 
                 <div class="grid grid-cols-1 gap-xs">
                   <div class="p-sm rounded-md border-2 border-primary bg-primary-tint flex items-center justify-between">
                     <div class="flex items-center gap-xs">
                       <svg class="lucide lucide-qr-code text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-qr-code"/></svg>
-                      <span data-design-text-token="body-small" class="font-body text-body-small text-ink">QRIS Dinamis</span>
+                      <span data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.feat_pay_mock_qris') }}</span>
                     </div>
-                    <span data-design-text-token="data" class="font-data text-data text-primary">Dipilih</span>
+                    <span data-design-text-token="data" class="font-data text-data text-primary">{{ __('messages.feat_pay_mock_selected') }}</span>
                   </div>
 
                   <div class="p-sm rounded-md border border-border-soft bg-bg flex items-center justify-between">
                     <div class="flex items-center gap-xs">
                       <svg class="lucide lucide-banknote text-text-muted text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-banknote"/></svg>
-                      <span data-design-text-token="body-small" class="font-body text-body-small text-ink">Tunai (Uang Pas)</span>
+                      <span data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.feat_pay_mock_cash') }}</span>
                     </div>
                     <span data-design-text-token="data" class="font-data text-data text-text-muted tabular-nums">Rp111.100</span>
                   </div>
@@ -559,7 +559,7 @@
                   <div class="p-sm rounded-md border border-border-soft bg-bg flex items-center justify-between">
                     <div class="flex items-center gap-xs">
                       <svg class="lucide lucide-credit-card text-text-muted text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-credit-card"/></svg>
-                      <span data-design-text-token="body-small" class="font-body text-body-small text-ink">Kartu Debit / Kredit</span>
+                      <span data-design-text-token="body-small" class="font-body text-body-small text-ink">{{ __('messages.feat_pay_mock_card') }}</span>
                     </div>
                     <span data-design-text-token="data" class="font-data text-data text-text-muted">EDC</span>
                   </div>
@@ -567,7 +567,7 @@
 
                 <div class="mt-auto pt-xs">
                   <div class="w-full h-2xl px-md rounded-full bg-primary text-bg font-button text-button flex items-center justify-center">
-                    <span data-design-text-token="button">Konfirmasi Pembayaran</span>
+                    <span data-design-text-token="button">{{ __('messages.feat_pay_mock_confirm') }}</span>
                   </div>
                 </div>
               </div>
@@ -585,47 +585,47 @@
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-chart-no-axes-column-increasing text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-chart"/></svg>
-                  <span data-design-text-token="title" class="font-title text-title text-ink">Ringkasan Penjualan Harian</span>
+                  <span data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.feat_reports_mock_title') }}</span>
                 </div>
-                <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">7 HARI TERAKHIR</span>
+                <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">{{ __('messages.feat_reports_mock_range') }}</span>
               </div>
 
               <!-- KPI Row -->
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-sm">
                 <div class="p-md rounded-lg border border-border-soft bg-bg-paper flex flex-col gap-2xs">
-                  <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Total Penjualan</span>
+                  <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_reports_kpi_sales') }}</span>
                   <span data-design-text-token="title-stat" class="font-title text-title-stat text-ink tabular-nums">Rp14,8 jt</span>
-                  <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">+12,4% vs pekan lalu</span>
+                  <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">{{ __('messages.feat_reports_kpi_sales_delta') }}</span>
                 </div>
                 <div class="p-md rounded-lg border border-border-soft bg-bg flex flex-col gap-2xs">
-                  <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Jumlah Transaksi</span>
+                  <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_reports_kpi_tx') }}</span>
                   <span data-design-text-token="title-stat" class="font-title text-title-stat text-ink tabular-nums">312</span>
-                  <span data-design-text-token="data" class="font-data text-data text-text-muted tabular-nums">Rata-rata 44/hari</span>
+                  <span data-design-text-token="data" class="font-data text-data text-text-muted tabular-nums">{{ __('messages.feat_reports_kpi_tx_avg') }}</span>
                 </div>
                 <div class="p-md rounded-lg border border-border-soft bg-bg flex flex-col gap-2xs">
-                  <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Produk Terlaris</span>
+                  <span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_reports_kpi_top') }}</span>
                   <span data-design-text-token="title" class="font-title text-title text-ink">Kopi Susu Aren</span>
-                  <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">148 gelas terjual</span>
+                  <span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">{{ __('messages.feat_reports_kpi_top_qty') }}</span>
                 </div>
               </div>
 
               <!-- Bar Chart & Top Products -->
               <div class="grid grid-cols-1 sm:grid-cols-12 gap-md items-end pt-xs">
                 <div class="sm:col-span-7 p-md rounded-lg border border-border-soft bg-bg flex flex-col gap-sm">
-                  <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-muted">PERFORMA PENJUALAN HARIAN</span>
+                  <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-muted">{{ __('messages.feat_reports_chart_title') }}</span>
                   <div class="grid grid-cols-7 gap-xs items-end h-[112px] pt-sm">
-                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary-tint h-[45%]"></div><span data-design-text-token="data" class="font-data text-data text-text-muted">Sen</span></div>
-                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary-tint h-[58%]"></div><span data-design-text-token="data" class="font-data text-data text-text-muted">Sel</span></div>
-                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary-tint h-[52%]"></div><span data-design-text-token="data" class="font-data text-data text-text-muted">Rab</span></div>
-                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary-tint h-[68%]"></div><span data-design-text-token="data" class="font-data text-data text-text-muted">Kam</span></div>
-                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary h-[84%]"></div><span data-design-text-token="data" class="font-data text-data text-ink">Jum</span></div>
-                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary h-[96%]"></div><span data-design-text-token="data" class="font-data text-data text-ink">Sab</span></div>
-                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary h-[88%]"></div><span data-design-text-token="data" class="font-data text-data text-ink">Min</span></div>
+                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary-tint h-[45%]"></div><span data-design-text-token="data" class="font-data text-data text-text-muted">{{ __('messages.feat_reports_day_mon') }}</span></div>
+                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary-tint h-[58%]"></div><span data-design-text-token="data" class="font-data text-data text-text-muted">{{ __('messages.feat_reports_day_tue') }}</span></div>
+                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary-tint h-[52%]"></div><span data-design-text-token="data" class="font-data text-data text-text-muted">{{ __('messages.feat_reports_day_wed') }}</span></div>
+                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary-tint h-[68%]"></div><span data-design-text-token="data" class="font-data text-data text-text-muted">{{ __('messages.feat_reports_day_thu') }}</span></div>
+                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary h-[84%]"></div><span data-design-text-token="data" class="font-data text-data text-ink">{{ __('messages.feat_reports_day_fri') }}</span></div>
+                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary h-[96%]"></div><span data-design-text-token="data" class="font-data text-data text-ink">{{ __('messages.feat_reports_day_sat') }}</span></div>
+                    <div class="flex flex-col items-center gap-2xs h-full justify-end"><div class="w-full rounded-t-sm bg-primary h-[88%]"></div><span data-design-text-token="data" class="font-data text-data text-ink">{{ __('messages.feat_reports_day_sun') }}</span></div>
                   </div>
                 </div>
 
                 <div class="sm:col-span-5 p-md rounded-lg border border-border-soft bg-bg-paper flex flex-col gap-xs">
-                  <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-muted">3 MENU TERLARIS</span>
+                  <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-text-muted">{{ __('messages.feat_reports_top_list_title') }}</span>
                   <div class="flex items-center justify-between pt-2xs"><span data-design-text-token="body-small" class="font-body text-body-small text-ink">1. Kopi Susu Aren</span><span data-design-text-token="data" class="font-data text-data text-primary tabular-nums">148</span></div>
                   <div class="flex items-center justify-between"><span data-design-text-token="body-small" class="font-body text-body-small text-ink">2. Nasi Goreng</span><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">94</span></div>
                   <div class="flex items-center justify-between"><span data-design-text-token="body-small" class="font-body text-body-small text-ink">3. Matcha Latte</span><span data-design-text-token="data" class="font-data text-data text-ink tabular-nums">76</span></div>
@@ -636,16 +636,16 @@
 
           <!-- Copy Column -->
           <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col items-start gap-md">
-            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">LAPORAN & ANALITIK</span>
-            <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">Pahami Angka Anda. Kembangkan Bisnis.</h2>
-            <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">Ubah transaksi harian menjadi wawasan yang membantu Anda mengambil keputusan lebih tepat.</p>
-            <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Pahami perkembangan bisnis melalui laporan penjualan yang mudah dibaca.</p>
+            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">{{ __('messages.feat_reports_eyebrow') }}</span>
+            <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">{{ __('messages.feat_reports_heading') }}</h2>
+            <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">{{ __('messages.feat_reports_lead') }}</p>
+            <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">{{ __('messages.feat_reports_desc') }}</p>
 
             <ul class="w-full pt-xs flex flex-col gap-sm">
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Ringkasan penjualan.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Jumlah transaksi.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Produk terlaris.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Grafik performa penjualan.</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_reports_bullet_1') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_reports_bullet_2') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_reports_bullet_3') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_reports_bullet_4') }}</span></li>
             </ul>
           </div>
         </div>
@@ -656,16 +656,16 @@
         <div class="max-w-[1008px] mx-auto px-lg grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
           <!-- Copy Column -->
           <div class="lg:col-span-5 flex flex-col items-start gap-md">
-            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">MANAJEMEN TIM</span>
-            <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">Satu Tim, Koordinasi Lebih Baik.</h2>
-            <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">Berikan perangkat dan akses yang tepat agar setiap staf bekerja maksimal.</p>
-            <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">Kelola pengguna dan pembagian akses sesuai kebutuhan operasional restoran.</p>
+            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-primary-tint text-primary font-eyebrow text-eyebrow uppercase">{{ __('messages.feat_team_eyebrow') }}</span>
+            <h2 data-design-text-token="headline" class="font-headline text-headline-mobile lg:text-headline text-ink text-balance">{{ __('messages.feat_team_heading') }}</h2>
+            <p data-design-text-token="body-lead" class="font-body text-body-lead text-ink-soft text-pretty">{{ __('messages.feat_team_lead') }}</p>
+            <p data-design-text-token="body" class="font-body text-body text-text-muted text-pretty">{{ __('messages.feat_team_desc') }}</p>
 
             <ul class="w-full pt-xs flex flex-col gap-sm">
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Manajemen akun staf.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Pengaturan peran pengguna.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Hak akses berdasarkan peran.</span></li>
-              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">Pengelolaan anggota tim.</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_team_bullet_1') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_team_bullet_2') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_team_bullet_3') }}</span></li>
+              <li class="flex items-start gap-sm"><svg class="lucide lucide-circle-check text-primary text-title shrink-0" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-circle-check"/></svg><span data-design-text-token="body" class="font-body text-body text-ink">{{ __('messages.feat_team_bullet_4') }}</span></li>
             </ul>
           </div>
 
@@ -675,34 +675,34 @@
               <div class="flex flex-wrap items-center justify-between gap-sm pb-sm border-b border-border-soft">
                 <div class="flex items-center gap-xs">
                   <svg class="lucide lucide-users-round text-primary text-title" width="1em" height="1em" aria-hidden="true" focusable="false"><use href="#icon-users-round"/></svg>
-                  <span data-design-text-token="title" class="font-title text-title text-ink">Daftar Staf &amp; Hak Akses</span>
+                  <span data-design-text-token="title" class="font-title text-title text-ink">{{ __('messages.feat_team_mock_title') }}</span>
                 </div>
-                <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">3 PERAN AKTIF</span>
+                <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data tabular-nums">{{ __('messages.feat_team_mock_roles') }}</span>
               </div>
 
               <div class="flex flex-col gap-sm">
                 <div class="p-md rounded-lg border border-border-soft bg-bg-paper flex flex-wrap items-center justify-between gap-sm">
                   <div class="flex items-center gap-sm">
                     <span class="w-xl h-xl rounded-full bg-primary-tint text-primary font-title text-body inline-flex items-center justify-center shrink-0">RN</span>
-                    <div class="flex flex-col"><span data-design-text-token="body" class="font-body text-body text-ink">Raka Nugraha</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Akses penuh laporan, menu &amp; pengaturan tim</span></div>
+                    <div class="flex flex-col"><span data-design-text-token="body" class="font-body text-body text-ink">Raka Nugraha</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_team_role_1_desc') }}</span></div>
                   </div>
-                  <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">Manajer Outlet</span>
+                  <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-primary-tint text-primary font-data text-data">{{ __('messages.feat_team_role_1_badge') }}</span>
                 </div>
 
                 <div class="p-md rounded-lg border border-border-soft bg-bg flex flex-wrap items-center justify-between gap-sm">
                   <div class="flex items-center gap-sm">
                     <span class="w-xl h-xl rounded-full bg-bg-cream text-text-on-cream font-title text-body inline-flex items-center justify-center shrink-0">SP</span>
-                    <div class="flex flex-col"><span data-design-text-token="body" class="font-body text-body text-ink">Siti Permata</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Transaksi POS, cetak struk &amp; tutup kasir</span></div>
+                    <div class="flex flex-col"><span data-design-text-token="body" class="font-body text-body text-ink">Siti Permata</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_team_role_2_desc') }}</span></div>
                   </div>
-                  <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-bg-subtle border border-border-soft text-ink font-data text-data">Kasir</span>
+                  <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-bg-subtle border border-border-soft text-ink font-data text-data">{{ __('messages.feat_team_role_2_badge') }}</span>
                 </div>
 
                 <div class="p-md rounded-lg border border-border-soft bg-bg flex flex-wrap items-center justify-between gap-sm">
                   <div class="flex items-center gap-sm">
                     <span class="w-xl h-xl rounded-full bg-bg-cream text-text-on-cream font-title text-body inline-flex items-center justify-center shrink-0">DW</span>
-                    <div class="flex flex-col"><span data-design-text-token="body" class="font-body text-body text-ink">Dimas Wijaya</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">Layar Dapur (KDS) &amp; pembaruan status masak</span></div>
+                    <div class="flex flex-col"><span data-design-text-token="body" class="font-body text-body text-ink">Dimas Wijaya</span><span data-design-text-token="caption" class="font-caption text-caption text-text-muted">{{ __('messages.feat_team_role_3_desc') }}</span></div>
                   </div>
-                  <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-bg-subtle border border-border-soft text-ink font-data text-data">Kepala Dapur</span>
+                  <span data-design-text-token="data" class="px-sm py-2xs rounded-full bg-bg-subtle border border-border-soft text-ink font-data text-data">{{ __('messages.feat_team_role_3_badge') }}</span>
                 </div>
               </div>
             </div>
@@ -714,17 +714,17 @@
       <section id="cta-fitur" class="py-4xl bg-bg-subtle border-t border-border-soft">
         <div class="max-w-[1008px] mx-auto px-lg">
           <div class="rounded-2xl border border-border-soft bg-bg-cream p-2xl md:p-3xl flex flex-col items-center text-center gap-lg shadow-[0_10px_24px_-4px_rgba(52,68,58,0.22)]">
-            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-bg-paper border border-dashed border-border-dashed text-text-on-cream font-eyebrow text-eyebrow uppercase">MULAI BERSAMA ATHENAKITCHEN</span>
-            <h2 data-design-text-token="headline-cta" class="font-headline text-headline-cta-mobile lg:text-headline-cta text-ink text-balance max-w-3xl">Siap mencoba seluruh fitur di kedai Anda?</h2>
+            <span data-design-text-token="eyebrow" class="inline-flex items-center px-sm py-2xs rounded-full bg-bg-paper border border-dashed border-border-dashed text-text-on-cream font-eyebrow text-eyebrow uppercase">{{ __('messages.feat_cta_eyebrow') }}</span>
+            <h2 data-design-text-token="headline-cta" class="font-headline text-headline-cta-mobile lg:text-headline-cta text-ink text-balance max-w-3xl">{{ __('messages.feat_cta_heading') }}</h2>
             <p data-design-text-token="body-lead" class="font-body text-body-lead text-text-on-cream max-w-prose text-pretty">
-              Jadwalkan sesi demo singkat bersama tim kami untuk melihat langsung alur kasir, layar dapur, dan laporan penjualan AthenaKitchen.
+              {{ __('messages.feat_cta_desc') }}
             </p>
             <div class="flex flex-wrap items-center justify-center gap-md pt-xs">
               <a href="{{ route('get-demo') }}" class="inline-flex items-center justify-center h-2xl px-lg rounded-full bg-primary text-bg font-button text-button hover:bg-primary-surface transition-colors duration-150">
-                <span data-design-text-token="button">Jadwalkan Demo</span>
+                <span data-design-text-token="button">{{ __('messages.feat_cta_primary') }}</span>
               </a>
               <a href="{{ route('hardware') }}#katalog-perangkat" class="inline-flex items-center justify-center h-2xl px-lg rounded-full bg-transparent text-ink border border-ink font-button text-button hover:bg-primary-tint transition-colors duration-150">
-                <span data-design-text-token="button">Lihat Perangkat Keras</span>
+                <span data-design-text-token="button">{{ __('messages.feat_cta_secondary') }}</span>
               </a>
             </div>
           </div>

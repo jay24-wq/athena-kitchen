@@ -2,6 +2,12 @@
 
 use Illuminate\Support\Facades\Route;
 
+Route::get('/lang/{locale}', function (string $locale) {
+    session(['locale' => $locale]);
+
+    return back();
+})->whereIn('locale', ['id', 'en'])->name('lang.switch');
+
 Route::get('/', function () {
     return view('home');
 })->name('home');
@@ -24,6 +30,7 @@ Route::get('/hardware/{slug}', function (string $slug) {
     abort_unless(isset($devices[$slug]), 404);
 
     return view('detail', [
+        'slug' => $slug,
         'device' => [...$devices[$slug], 'slug' => $slug],
         'relatedDevices' => collect($devices)->except($slug)->take(3),
     ]);
